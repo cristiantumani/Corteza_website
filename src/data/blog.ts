@@ -20,6 +20,164 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "google-workspace-meeting-productivity",
+    title: "Google Workspace Meeting Productivity: A Follow-Through Setup",
+    description:
+      "Google Workspace meeting productivity: how to set up Calendar, Meet, Gemini notes, Docs and Tasks so meetings end in decisions and action items that get done.",
+    date: "2026-11-30",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    content: [
+      {
+        type: "p",
+        text: "Most teams on Google Workspace already have everything they need for productive meetings: Calendar for planning, Meet for the call, Gemini to take notes, Docs to keep them, Tasks and Chat for what comes after. What they usually don't have is a setup that connects them. Google Workspace meeting productivity is less about new features than about using the ones you have in a sequence: before, during and after the meeting.",
+      },
+      {
+        type: "p",
+        text: "This guide walks through that sequence, ends with a one-time setup checklist you can do in about half an hour, and is honest about where the built-in tools stop. Nothing here needs an add-on. If an option doesn't appear for you, your Workspace plan or your admin's settings may not include it, so it's worth a quick check with whoever manages your account.",
+      },
+      {
+        type: "h2",
+        text: "Before the meeting: Google Calendar",
+      },
+      {
+        type: "p",
+        text: "Most meeting problems start in the invite: a vague title, too many people, no stated purpose. A few habits in Calendar fix a surprising number of them:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Write the expected outcome in the event description. \"We'll decide the Q1 launch date\" tells people why they're invited and gives everyone a way to judge afterwards whether the meeting worked.",
+          "Attach the meeting's running document to the event, especially for recurring meetings, so the agenda and last time's open items are one click away.",
+          "Mark people who only need the result as optional, or leave them out and send them the summary.",
+          "Use Calendar's default duration and buffer settings, so meetings end a few minutes early instead of running back to back.",
+          "Turn on note-taking from the event for recurring meetings where it makes sense, so it doesn't depend on someone remembering at the start of the call.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "During the meeting: Google Meet and Gemini",
+      },
+      {
+        type: "p",
+        text: "If your Workspace plan includes it, Gemini's \"Take notes for me\" writes a Google Doc after the call with a summary, suggested next steps and, since this year, a Decisions section. Meet transcripts are another option. Either way, the notes are only as good as what was said clearly in the room, so two habits matter more than any setting:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Say decisions as decisions. \"So we're going with option B, Diego owns it\" is easy for a person or an AI to capture. A round of nodding isn't.",
+          "End with a one-minute read-back. The person running the meeting repeats each decision and action item with an owner and a date. It catches misunderstandings while everyone is still there, and it gives the notes a clean version to record.",
+        ],
+      },
+      {
+        type: "link",
+        text: "What Gemini's notes capture well, where they fall short, and how to turn them into follow-through.",
+        href: "/blog/gemini-take-notes-for-me",
+        linkLabel: "Gemini Take notes for me: what it captures and what it misses",
+      },
+      {
+        type: "h2",
+        text: "After the meeting: Docs, Tasks and Chat",
+      },
+      {
+        type: "p",
+        text: "The notes document is saved to the organiser's Drive and attached to the Calendar event. That's where most teams stop. A few minutes the same day make the difference:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Check the notes against what you remember. Fix owners, add dates nobody said aloud, delete anything that wasn't really agreed.",
+          "Move each action item to where its owner plans their week. Google Tasks is the simplest option inside Workspace: tasks with a date show up in Google Calendar.",
+          "Post a two-line summary with a link to the notes in the team's Google Chat space, so people who weren't there see the same version.",
+          "Add decisions to the team's decision log, with a link back to the notes, so they can be found later without knowing which meeting they came from.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Between meetings: one place for what's still open",
+      },
+      {
+        type: "p",
+        text: "The weakest point in most Workspace setups isn't any single tool. It's that every meeting produces its own document, in its own organiser's Drive, and nothing connects them. Two lightweight fixes help:",
+      },
+      {
+        type: "ul",
+        items: [
+          "One running doc per recurring meeting, newest week at the top, attached to the recurring Calendar event. Each week starts with what's still open from the last one.",
+          "One shared Google Sheet as the team's decision log: decision, why, owner, date, status and a link to the meeting notes. It's the place to answer \"what did we decide about X?\" without opening ten documents.",
+        ],
+      },
+      {
+        type: "link",
+        text: "How to keep a running log of what's decided across your Google Meet meetings, manually or automatically.",
+        href: "/blog/google-meet-decision-log",
+        linkLabel: "Google Meet decision log: keep every decision findable",
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "Google Workspace has the pieces for productive meetings. What makes them work is the sequence: an invite with an expected outcome, clear decisions said out loud, notes checked the same day, action items moved to where people plan their week, and one place where what's still open stays visible between meetings.",
+      },
+      {
+        type: "h2",
+        text: "A 30-minute setup checklist",
+      },
+      {
+        type: "p",
+        text: "If you run a team on Workspace, this is a one-time setup that pays off from the next meeting:",
+      },
+      {
+        type: "ol",
+        items: [
+          "For each recurring meeting, create a running doc and attach it to the Calendar event.",
+          "Add one line to each recurring event's description: what this meeting is for and what it should produce.",
+          "Turn on note-taking for the recurring meetings where it's appropriate, and agree with the team when it's off (1:1s, sensitive topics).",
+          "Create the team's decision log in a shared Sheet, with the columns above, and pin it in the team's Chat space.",
+          "Agree on one rule: whoever runs a meeting checks the notes and moves action items to Tasks the same day.",
+          "Set your Calendar's default meeting length and buffer so meetings end a few minutes early.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "What a week looks like with this setup",
+      },
+      {
+        type: "p",
+        text: "Monday's product sync has a running doc attached to the event and a one-line goal: decide the onboarding changes for January. Notes are on. The meeting ends with a one-minute read-back: two decisions, four action items, one open question about pricing for small teams. By Monday afternoon, the person who ran it has checked the notes, moved the four action items to Tasks with dates, added the two decisions to the team's Sheet and posted a short summary in the Chat space.",
+      },
+      {
+        type: "p",
+        text: "The next Monday, the running doc opens with last week's items: three done, one blocked, and the pricing question still open, now with an owner. The meeting starts from there instead of from a blank page. Nothing in this week needed a new tool, only ten minutes after the meeting and the discipline to do them every time.",
+      },
+      {
+        type: "h2",
+        text: "Where the built-in tools stop",
+      },
+      {
+        type: "p",
+        text: "This setup works, but it depends on people doing the after-meeting steps every time. It tends to slip in exactly the weeks when it matters most: too many meetings, too little time. The gaps are predictable:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Copying action items from notes to Tasks is manual, so it's the first step to be skipped.",
+          "Nothing carries open items from one session of a meeting into the next unless someone does it.",
+          "A question raised in one meeting and answered in another stays open in the first one's notes.",
+          "Notes inherit the organiser's sharing settings, so check who can see a doc before anything personal or sensitive goes into it.",
+        ],
+      },
+      {
+        type: "p",
+        text: "That's the part Corteza automates for teams on Google Workspace. It reads each Google Meet transcript or Gemini notes, with no bot in the call, and keeps the decisions, action items, open questions and risks, each with the meeting it came from. Your own action items with a due date can go to Google Tasks so they appear on Google Calendar, and a morning email lists what's due plus, with calendar access, what's still open from earlier sessions of today's meetings. Transcripts aren't stored, only the outcomes.",
+      },
+      {
+        type: "cta",
+        text: "Corteza connects Google Meet, Gemini notes, Calendar and Tasks into one follow-through loop. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "ai-meeting-assistant-follow-through",
     title: "AI Meeting Assistants Take Notes. Who Does the Follow-Through?",
     description:
