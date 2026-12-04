@@ -20,6 +20,168 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "onboarding-new-team-members-context",
+    title: "Onboarding New Team Members: The Context Behind Decisions",
+    description:
+      "Onboarding new team members means more than tools and processes. How to give new hires the context behind past decisions: a context pack and a first-month plan.",
+    date: "2026-12-03",
+    readTime: "6 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    content: [
+      {
+        type: "p",
+        text: "Week two. The new product manager asks a reasonable question in a meeting: \"Why don't we offer annual billing?\" Three people answer, and they give three different reasons. One of them is out of date. Onboarding new team members usually covers tools, processes and people. What it rarely covers is the context behind past decisions, and that's the part new hires need most to do good work.",
+      },
+      {
+        type: "p",
+        text: "This post covers why context is the hardest part of onboarding, what new hires actually need to know, how to build a context pack in an afternoon, and a simple first-month plan that works for any role, not only engineering.",
+      },
+      {
+        type: "h2",
+        text: "Why context is the hardest part of onboarding",
+      },
+      {
+        type: "ul",
+        items: [
+          "Documentation explains how, not why. Onboarding docs describe the current setup. The reasons behind it live in meetings, threads and people's heads.",
+          "New hires don't know what to ask. You can't ask about a decision you don't know was made.",
+          "They hesitate to ask. Questioning how things are done in week two feels risky, so many people just work around what they don't understand.",
+          "The people who know are busy. The answers sit with the most senior people on the team, whose time is the scarcest.",
+          "Some of what they hear is outdated. Decisions change, but the old version keeps circulating, especially in conversation.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The result is predictable. New hires either reopen settled debates, which frustrates the team, or quietly follow rules they don't understand, which means they can't tell when one should change.",
+      },
+      {
+        type: "h2",
+        text: "What context new hires actually need",
+      },
+      {
+        type: "p",
+        text: "Not everything. A new hire needs the small set of decisions and open questions that shape their own area:",
+      },
+      {
+        type: "ul",
+        items: [
+          "The ten to fifteen decisions that most affect their work, each with the reason and the alternatives that were rejected.",
+          "What's still open: the questions nobody has answered yet and the risks the team is watching, with who owns each.",
+          "Who owns what, so they know whom to ask about a decision instead of whoever happens to be nearby.",
+          "What has been tried and didn't work. \"We tested a free tier in 2025 and stopped it after three months\" saves weeks of re-proposing.",
+          "How decisions get made here: who decides, where it's recorded, and how to reopen something.",
+        ],
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "The fastest way to get a new hire productive is to hand them the context behind the decisions that shape their work: what was decided, why, what was rejected, and what's still open. A short context pack prepared before day one does more than a long reading list.",
+      },
+      {
+        type: "h2",
+        text: "Build a context pack in an afternoon",
+      },
+      {
+        type: "p",
+        text: "A context pack is one short document per role or area. It's the first thing a new hire reads, and it can be put together in a few hours:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Ask the two or three people closest to the new hire's area: \"What are the decisions someone new here needs to understand?\" Write down everything they mention.",
+          "Pick the ten to fifteen that matter most, and write each as a short decision record: what was decided, why, what was rejected, who owns it, when.",
+          "List the open questions and risks in the area, each with an owner and a next step.",
+          "Add a short \"things we tried\" section, with one line each on what happened.",
+          "Add a map of who owns which decisions and areas.",
+          "Link everything to where it lives, the decision log, meeting notes or documents, so the pack stays an index, not a copy.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The first pack takes an afternoon. The second one, for the next hire in the same area, takes an hour, because most of it only needs updating. Keep it short on purpose: if the pack grows past two or three pages, it has turned back into the reading list it was meant to replace.",
+      },
+      {
+        type: "h3",
+        text: "What a context pack looks like",
+      },
+      {
+        type: "p",
+        text: "For a new customer success lead, a pack might open with twelve decisions: why onboarding calls are capped at 45 minutes, why accounts under a certain size get email support only, why the team stopped offering custom training last spring, and so on, each in three or four lines with a link. Then four open questions, such as whether to start charging for premium onboarding, each with an owner. Then a short \"things we tried\" list: a community forum that nobody used, a quarterly review call that customers kept cancelling. Then a map of who owns what across support, sales and product. Two pages in total, and the new lead walks into their first team meeting knowing why things are the way they are.",
+      },
+      {
+        type: "link",
+        text: "How to write each entry so someone who wasn't there can understand it.",
+        href: "/blog/how-to-write-a-decision-record",
+        linkLabel: "How to write a decision record (with examples)",
+      },
+      {
+        type: "h2",
+        text: "A first-month plan",
+      },
+      {
+        type: "ul",
+        items: [
+          "Week 1: the new hire reads the context pack, then has a 30-minute \"why\" session with their manager to go through the decisions they found surprising.",
+          "Week 2: they join the recurring meetings in their area, with access to each meeting's running document, so they see the open items as well as the discussion.",
+          "Week 3: they keep a list of every \"why do we…?\" question that comes up. Each answer gets written down in the decision log, not just given verbally.",
+          "Week 4: they review the context pack with fresh eyes and fix what was missing, unclear or out of date. The next hire benefits.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Week three is where the pack starts to pay for itself. Every question a new hire asks is one the next person would have asked too. Writing the answer down once turns onboarding into something that improves with every hire instead of repeating the same conversations.",
+      },
+      {
+        type: "p",
+        text: "For remote hires, all of this matters more. They can't overhear the hallway explanation or notice who people go to with questions. A written pack and a written record of answers are often the only way the context reaches them at all.",
+      },
+      {
+        type: "h3",
+        text: "For managers",
+      },
+      {
+        type: "ul",
+        items: [
+          "Prepare the pack before day one, not during week one.",
+          "Say explicitly that asking \"why\" is expected, and that \"we should change this\" is a fine conclusion once they understand the reason.",
+          "Mark decisions that have been replaced. Nothing confuses a new hire faster than two contradictory answers that were both true at some point.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sending a reading list of forty documents. Volume isn't context; the new hire can't tell what matters.",
+          "Relying only on conversation. Verbal context is selective, inconsistent and gone when the person explaining it leaves.",
+          "Making one buddy the single source of history. Buddies help, but they only know what they were part of.",
+          "Doing it only for engineers. Sales, support, operations and product hires inherit just as many past decisions.",
+        ],
+      },
+      {
+        type: "link",
+        text: "What lost context costs when engineers join a team, and how to reduce it.",
+        href: "/blog/the-hidden-cost-of-lost-context-when-engineers-join-your-team",
+        linkLabel: "The hidden cost of lost context when engineers join your team",
+      },
+      {
+        type: "h2",
+        text: "Gathering the context faster",
+      },
+      {
+        type: "p",
+        text: "The slow part of building a context pack is finding the decisions: they're scattered across months of meetings. For teams on Google Meet, Corteza keeps the decisions, open questions and risks from each meeting, with the meeting they came from and a short quote as evidence. A manager preparing a pack can ask \"What did we decide about pricing?\" and get the answer from their own meetings, with sources, instead of reconstructing it from memory. And from the new hire's first day, the decisions and action items from their own meetings are captured for them too.",
+      },
+      {
+        type: "cta",
+        text: "Corteza keeps the decisions from your Google Meet meetings findable, with their evidence, so the context isn't lost when people join. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "google-workspace-meeting-productivity",
     title: "Google Workspace Meeting Productivity: A Follow-Through Setup",
     description:

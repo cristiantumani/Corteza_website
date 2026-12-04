@@ -12,6 +12,7 @@ After a meeting, Corteza follows every decision and commitment until it's done. 
 
 ## Blog
 
+- [Onboarding New Team Members: The Context Behind Decisions](/blog/onboarding-new-team-members-context): How to give new hires the context behind past decisions: a short context pack and a first-month plan.
 - [Google Workspace Meeting Productivity: A Follow-Through Setup](/blog/google-workspace-meeting-productivity): How to use Calendar, Meet, Gemini notes, Docs, Tasks and Chat in sequence so meetings end in decisions and action items that get done.
 - [AI Meeting Assistants Take Notes. Who Does the Follow-Through?](/blog/ai-meeting-assistant-follow-through): What AI note-takers do well, where follow-up breaks after the call, and what to look for in a tool that closes the loop.
 - [How to Write a Decision Record (With Examples)](/blog/how-to-write-a-decision-record): The parts a good decision record needs, before-and-after examples, a template, and the writing mistakes to avoid.
