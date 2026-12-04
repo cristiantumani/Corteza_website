@@ -6,6 +6,11 @@ export interface BlogPost {
   readTime: string;
   category: string;
   author: string;
+  /**
+   * One or two sentences on how Corteza helps with this post's problem, shown in a box halfway through
+   * the article (before the h2 nearest the middle). Only claims from docs/seo/product-facts.md.
+   */
+  pitch?: string;
   content: BlogSection[];
 }
 
@@ -28,6 +33,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza keeps every decision from your Google Meet meetings with the meeting it came from and a quote, so a new teammate can ask \"Why did we choose this?\" and get the answer with its source.",
     content: [
       {
         type: "p",
@@ -190,6 +196,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza reads your Google Meet transcripts and Gemini notes after each meeting and keeps the decisions, action items, open questions and risks. No bot joins the call.",
     content: [
       {
         type: "p",
@@ -348,6 +355,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Gemini takes the notes. Corteza turns them into action items with owners and due dates, and each person gets a morning email with what's due.",
     content: [
       {
         type: "p",
@@ -523,6 +531,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza writes these records for you from Google Meet: each decision as a short headline with its why, the meeting it came from and a quote as evidence.",
     content: [
       {
         type: "p",
@@ -711,6 +720,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza lists each of your Google Meet meetings with what came out of it: decisions, action items, open questions and risks. Meetings that end in nothing become easy to spot.",
     content: [
       {
         type: "p",
@@ -878,6 +888,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza keeps the decisions from your Google Meet meetings searchable: ask \"What did we decide about pricing?\" and get the answer with its sources.",
     content: [
       {
         type: "p",
@@ -1050,6 +1061,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza captures the owner of each action item from your Google Meet meetings, with the due date when it's stated, and each owner gets a morning email with what's due.",
     content: [
       {
         type: "p",
@@ -1238,6 +1250,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza captures open questions and risks from Google Meet with who raised them, shows how long each has been open and its next step, and lets you mark them answered or mitigated.",
     content: [
       {
         type: "p",
@@ -1411,6 +1424,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza's morning email preps today's meetings with what's still open from their earlier sessions, so \"open from last week\" is already written before you start.",
     content: [
       {
         type: "p",
@@ -1578,6 +1592,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Engineering Leadership",
     author: "Cristian Tumani",
+    pitch: "For the decisions that never become an ADR, Corteza captures them from your Google Meet meetings, each with the meeting it came from and a quote as evidence.",
     content: [
       {
         type: "p",
@@ -1757,6 +1772,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza preps your recurring Google Meet meetings, 1:1s included: the morning email lists what's still open from your earlier sessions. People matters stay visible only to you.",
     content: [
       {
         type: "p",
@@ -1942,6 +1958,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza builds the decision log from your Google Meet transcripts and Gemini notes: decisions, action items, open questions and risks, each linked to the meeting it came from.",
     content: [
       {
         type: "p",
@@ -2124,6 +2141,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza pulls the action items out of your Google Meet meetings with owners and due dates, and each owner gets a morning email with what's due and overdue.",
     content: [
       {
         type: "p",
@@ -2320,6 +2338,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza reads Gemini's \"Take notes for me\" notes after each Google Meet meeting and turns them into decisions and action items with owners and due dates.",
     content: [
       {
         type: "p",
@@ -2517,6 +2536,7 @@ export const posts: BlogPost[] = [
     readTime: "7 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza is a decision log for Google Meet: it reads each meeting's transcript or Gemini notes and saves the decisions, with no bot in the call.",
     content: [
       {
         type: "p",
@@ -2711,6 +2731,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza keeps every decision from your Google Meet meetings. Before reopening a topic, ask \"What did we decide about this?\" and get the answer with its source.",
     content: [
       {
         type: "p",
@@ -2852,6 +2873,7 @@ export const posts: BlogPost[] = [
     readTime: "7 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza documents the decisions from your Google Meet meetings without anyone writing them up: you only confirm or dismiss what it captured.",
     content: [
       {
         type: "p",
@@ -3041,6 +3063,7 @@ export const posts: BlogPost[] = [
     readTime: "8 min read",
     category: "Engineering Leadership",
     author: "Cristian Tumani",
+    pitch: "New engineers can ask Corteza why things are the way they are: the decisions from your Google Meet meetings, each with its meeting and a quote as evidence.",
     content: [
       {
         type: "p",

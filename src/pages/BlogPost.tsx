@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Clock, Tag, Calendar } from "lucide-react";
 import { getPostBySlug, BlogSection } from "@/data/blog";
@@ -99,6 +100,35 @@ const renderSection = (section: BlogSection, index: number, slug: string) => {
   }
 };
 
+/** Where the pitch box goes: before the h2 nearest the middle of the article (never the first section) */
+const pitchIndex = (content: BlogSection[]): number => {
+  let best = -1;
+  content.forEach((section, index) => {
+    if (section.type !== "h2" || index === 0) return;
+    if (best === -1 || Math.abs(index - content.length / 2) < Math.abs(best - content.length / 2)) best = index;
+  });
+  return best;
+};
+
+/** Halfway through the article: how Corteza helps with this post's problem (post.pitch) */
+const PitchBox = ({ text, slug }: { text: string; slug: string }) => (
+  <aside className="bg-card border border-primary/20 rounded-2xl p-6 my-10" aria-label="About Corteza">
+    <p className="text-xs font-semibold uppercase tracking-wide text-primary mb-2">On Google Meet?</p>
+    <p className="text-foreground leading-relaxed mb-4">{text}</p>
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+      <Link
+        to="/early-access"
+        onClick={() => track("cta_click", { cta: "request_early_access", location: "blog_inline", slug })}
+      >
+        <Button variant="hero" size="sm">
+          Request early access
+        </Button>
+      </Link>
+      <span className="text-sm text-muted-foreground">Free during the beta</span>
+    </div>
+  </aside>
+);
+
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
   const post = slug ? getPostBySlug(slug) : undefined;
@@ -183,7 +213,12 @@ const BlogPost = () => {
 
           {/* Article body */}
           <article>
-            {post.content.map((section, index) => renderSection(section, index, post.slug))}
+            {post.content.map((section, index) => (
+              <Fragment key={index}>
+                {post.pitch && index === pitchIndex(post.content) && <PitchBox text={post.pitch} slug={post.slug} />}
+                {renderSection(section, index, post.slug)}
+              </Fragment>
+            ))}
           </article>
 
           {/* Bottom nav */}
