@@ -3,14 +3,1224 @@
 // supabase function: mcp
 // Bundled from src/lib/mcp/index.ts by @lovable.dev/mcp-js.
 // src/lib/mcp/index.ts
-import { defineMcp } from "npm:@lovable.dev/mcp-js@3.0.4";
+import { defineMcp } from "npm:@lovable.dev/mcp-js@3.6.2";
 
 // src/lib/mcp/tools/blog.ts
-import { defineTool, ToolError } from "npm:@lovable.dev/mcp-js@3.0.4";
+import { defineTool, ToolError } from "npm:@lovable.dev/mcp-js@3.6.2";
 import { z } from "npm:zod@^4.6.5";
 
 // src/data/blog.ts
 var posts = [
+  {
+    slug: "onboarding-new-team-members-context",
+    title: "Onboarding New Team Members: The Context Behind Decisions",
+    description: "Onboarding new team members means more than tools and processes. How to give new hires the context behind past decisions: a context pack and a first-month plan.",
+    date: "2026-12-03",
+    readTime: "6 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: 'Corteza keeps every decision from your Google Meet meetings with the meeting it came from and a quote, so a new teammate can ask "Why did we choose this?" and get the answer with its source.',
+    content: [
+      {
+        type: "p",
+        text: `Week two. The new product manager asks a reasonable question in a meeting: "Why don't we offer annual billing?" Three people answer, and they give three different reasons. One of them is out of date. Onboarding new team members usually covers tools, processes and people. What it rarely covers is the context behind past decisions, and that's the part new hires need most to do good work.`
+      },
+      {
+        type: "p",
+        text: "This post covers why context is the hardest part of onboarding, what new hires actually need to know, how to build a context pack in an afternoon, and a simple first-month plan that works for any role, not only engineering."
+      },
+      {
+        type: "h2",
+        text: "Why context is the hardest part of onboarding"
+      },
+      {
+        type: "ul",
+        items: [
+          "Documentation explains how, not why. Onboarding docs describe the current setup. The reasons behind it live in meetings, threads and people's heads.",
+          "New hires don't know what to ask. You can't ask about a decision you don't know was made.",
+          "They hesitate to ask. Questioning how things are done in week two feels risky, so many people just work around what they don't understand.",
+          "The people who know are busy. The answers sit with the most senior people on the team, whose time is the scarcest.",
+          "Some of what they hear is outdated. Decisions change, but the old version keeps circulating, especially in conversation."
+        ]
+      },
+      {
+        type: "p",
+        text: "The result is predictable. New hires either reopen settled debates, which frustrates the team, or quietly follow rules they don't understand, which means they can't tell when one should change."
+      },
+      {
+        type: "h2",
+        text: "What context new hires actually need"
+      },
+      {
+        type: "p",
+        text: "Not everything. A new hire needs the small set of decisions and open questions that shape their own area:"
+      },
+      {
+        type: "ul",
+        items: [
+          "The ten to fifteen decisions that most affect their work, each with the reason and the alternatives that were rejected.",
+          "What's still open: the questions nobody has answered yet and the risks the team is watching, with who owns each.",
+          "Who owns what, so they know whom to ask about a decision instead of whoever happens to be nearby.",
+          `What has been tried and didn't work. "We tested a free tier in 2025 and stopped it after three months" saves weeks of re-proposing.`,
+          "How decisions get made here: who decides, where it's recorded, and how to reopen something."
+        ]
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "The fastest way to get a new hire productive is to hand them the context behind the decisions that shape their work: what was decided, why, what was rejected, and what's still open. A short context pack prepared before day one does more than a long reading list."
+      },
+      {
+        type: "h2",
+        text: "Build a context pack in an afternoon"
+      },
+      {
+        type: "p",
+        text: "A context pack is one short document per role or area. It's the first thing a new hire reads, and it can be put together in a few hours:"
+      },
+      {
+        type: "ol",
+        items: [
+          `Ask the two or three people closest to the new hire's area: "What are the decisions someone new here needs to understand?" Write down everything they mention.`,
+          "Pick the ten to fifteen that matter most, and write each as a short decision record: what was decided, why, what was rejected, who owns it, when.",
+          "List the open questions and risks in the area, each with an owner and a next step.",
+          'Add a short "things we tried" section, with one line each on what happened.',
+          "Add a map of who owns which decisions and areas.",
+          "Link everything to where it lives, the decision log, meeting notes or documents, so the pack stays an index, not a copy."
+        ]
+      },
+      {
+        type: "p",
+        text: "The first pack takes an afternoon. The second one, for the next hire in the same area, takes an hour, because most of it only needs updating. Keep it short on purpose: if the pack grows past two or three pages, it has turned back into the reading list it was meant to replace."
+      },
+      {
+        type: "h3",
+        text: "What a context pack looks like"
+      },
+      {
+        type: "p",
+        text: 'For a new customer success lead, a pack might open with twelve decisions: why onboarding calls are capped at 45 minutes, why accounts under a certain size get email support only, why the team stopped offering custom training last spring, and so on, each in three or four lines with a link. Then four open questions, such as whether to start charging for premium onboarding, each with an owner. Then a short "things we tried" list: a community forum that nobody used, a quarterly review call that customers kept cancelling. Then a map of who owns what across support, sales and product. Two pages in total, and the new lead walks into their first team meeting knowing why things are the way they are.'
+      },
+      {
+        type: "link",
+        text: "How to write each entry so someone who wasn't there can understand it.",
+        href: "/blog/how-to-write-a-decision-record",
+        linkLabel: "How to write a decision record (with examples)"
+      },
+      {
+        type: "h2",
+        text: "A first-month plan"
+      },
+      {
+        type: "ul",
+        items: [
+          'Week 1: the new hire reads the context pack, then has a 30-minute "why" session with their manager to go through the decisions they found surprising.',
+          "Week 2: they join the recurring meetings in their area, with access to each meeting's running document, so they see the open items as well as the discussion.",
+          'Week 3: they keep a list of every "why do we\u2026?" question that comes up. Each answer gets written down in the decision log, not just given verbally.',
+          "Week 4: they review the context pack with fresh eyes and fix what was missing, unclear or out of date. The next hire benefits."
+        ]
+      },
+      {
+        type: "p",
+        text: "Week three is where the pack starts to pay for itself. Every question a new hire asks is one the next person would have asked too. Writing the answer down once turns onboarding into something that improves with every hire instead of repeating the same conversations."
+      },
+      {
+        type: "p",
+        text: "For remote hires, all of this matters more. They can't overhear the hallway explanation or notice who people go to with questions. A written pack and a written record of answers are often the only way the context reaches them at all."
+      },
+      {
+        type: "h3",
+        text: "For managers"
+      },
+      {
+        type: "ul",
+        items: [
+          "Prepare the pack before day one, not during week one.",
+          'Say explicitly that asking "why" is expected, and that "we should change this" is a fine conclusion once they understand the reason.',
+          "Mark decisions that have been replaced. Nothing confuses a new hire faster than two contradictory answers that were both true at some point."
+        ]
+      },
+      {
+        type: "h2",
+        text: "Common mistakes"
+      },
+      {
+        type: "ul",
+        items: [
+          "Sending a reading list of forty documents. Volume isn't context; the new hire can't tell what matters.",
+          "Relying only on conversation. Verbal context is selective, inconsistent and gone when the person explaining it leaves.",
+          "Making one buddy the single source of history. Buddies help, but they only know what they were part of.",
+          "Doing it only for engineers. Sales, support, operations and product hires inherit just as many past decisions."
+        ]
+      },
+      {
+        type: "link",
+        text: "What lost context costs when engineers join a team, and how to reduce it.",
+        href: "/blog/the-hidden-cost-of-lost-context-when-engineers-join-your-team",
+        linkLabel: "The hidden cost of lost context when engineers join your team"
+      },
+      {
+        type: "h2",
+        text: "Gathering the context faster"
+      },
+      {
+        type: "p",
+        text: `The slow part of building a context pack is finding the decisions: they're scattered across months of meetings. For teams on Google Meet, Corteza keeps the decisions, open questions and risks from each meeting, with the meeting they came from and a short quote as evidence. A manager preparing a pack can ask "What did we decide about pricing?" and get the answer from their own meetings, with sources, instead of reconstructing it from memory. And from the new hire's first day, the decisions and action items from their own meetings are captured for them too.`
+      },
+      {
+        type: "cta",
+        text: "Corteza keeps the decisions from your Google Meet meetings findable, with their evidence, so the context isn't lost when people join. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
+  {
+    slug: "google-workspace-meeting-productivity",
+    title: "Google Workspace Meeting Productivity: A Follow-Through Setup",
+    description: "Google Workspace meeting productivity: how to set up Calendar, Meet, Gemini notes, Docs and Tasks so meetings end in decisions and action items that get done.",
+    date: "2026-11-30",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: "Corteza reads your Google Meet transcripts and Gemini notes after each meeting and keeps the decisions, action items, open questions and risks. No bot joins the call.",
+    content: [
+      {
+        type: "p",
+        text: "Most teams on Google Workspace already have everything they need for productive meetings: Calendar for planning, Meet for the call, Gemini to take notes, Docs to keep them, Tasks and Chat for what comes after. What they usually don't have is a setup that connects them. Google Workspace meeting productivity is less about new features than about using the ones you have in a sequence: before, during and after the meeting."
+      },
+      {
+        type: "p",
+        text: "This guide walks through that sequence, ends with a one-time setup checklist you can do in about half an hour, and is honest about where the built-in tools stop. Nothing here needs an add-on. If an option doesn't appear for you, your Workspace plan or your admin's settings may not include it, so it's worth a quick check with whoever manages your account."
+      },
+      {
+        type: "h2",
+        text: "Before the meeting: Google Calendar"
+      },
+      {
+        type: "p",
+        text: "Most meeting problems start in the invite: a vague title, too many people, no stated purpose. A few habits in Calendar fix a surprising number of them:"
+      },
+      {
+        type: "ul",
+        items: [
+          `Write the expected outcome in the event description. "We'll decide the Q1 launch date" tells people why they're invited and gives everyone a way to judge afterwards whether the meeting worked.`,
+          "Attach the meeting's running document to the event, especially for recurring meetings, so the agenda and last time's open items are one click away.",
+          "Mark people who only need the result as optional, or leave them out and send them the summary.",
+          "Use Calendar's default duration and buffer settings, so meetings end a few minutes early instead of running back to back.",
+          "Turn on note-taking from the event for recurring meetings where it makes sense, so it doesn't depend on someone remembering at the start of the call."
+        ]
+      },
+      {
+        type: "h2",
+        text: "During the meeting: Google Meet and Gemini"
+      },
+      {
+        type: "p",
+        text: `If your Workspace plan includes it, Gemini's "Take notes for me" writes a Google Doc after the call with a summary, suggested next steps and, since this year, a Decisions section. Meet transcripts are another option. Either way, the notes are only as good as what was said clearly in the room, so two habits matter more than any setting:`
+      },
+      {
+        type: "ul",
+        items: [
+          `Say decisions as decisions. "So we're going with option B, Diego owns it" is easy for a person or an AI to capture. A round of nodding isn't.`,
+          "End with a one-minute read-back. The person running the meeting repeats each decision and action item with an owner and a date. It catches misunderstandings while everyone is still there, and it gives the notes a clean version to record."
+        ]
+      },
+      {
+        type: "link",
+        text: "What Gemini's notes capture well, where they fall short, and how to turn them into follow-through.",
+        href: "/blog/gemini-take-notes-for-me",
+        linkLabel: "Gemini Take notes for me: what it captures and what it misses"
+      },
+      {
+        type: "h2",
+        text: "After the meeting: Docs, Tasks and Chat"
+      },
+      {
+        type: "p",
+        text: "The notes document is saved to the organiser's Drive and attached to the Calendar event. That's where most teams stop. A few minutes the same day make the difference:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Check the notes against what you remember. Fix owners, add dates nobody said aloud, delete anything that wasn't really agreed.",
+          "Move each action item to where its owner plans their week. Google Tasks is the simplest option inside Workspace: tasks with a date show up in Google Calendar.",
+          "Post a two-line summary with a link to the notes in the team's Google Chat space, so people who weren't there see the same version.",
+          "Add decisions to the team's decision log, with a link back to the notes, so they can be found later without knowing which meeting they came from."
+        ]
+      },
+      {
+        type: "h2",
+        text: "Between meetings: one place for what's still open"
+      },
+      {
+        type: "p",
+        text: "The weakest point in most Workspace setups isn't any single tool. It's that every meeting produces its own document, in its own organiser's Drive, and nothing connects them. Two lightweight fixes help:"
+      },
+      {
+        type: "ul",
+        items: [
+          "One running doc per recurring meeting, newest week at the top, attached to the recurring Calendar event. Each week starts with what's still open from the last one.",
+          `One shared Google Sheet as the team's decision log: decision, why, owner, date, status and a link to the meeting notes. It's the place to answer "what did we decide about X?" without opening ten documents.`
+        ]
+      },
+      {
+        type: "link",
+        text: "How to keep a running log of what's decided across your Google Meet meetings, manually or automatically.",
+        href: "/blog/google-meet-decision-log",
+        linkLabel: "Google Meet decision log: keep every decision findable"
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "Google Workspace has the pieces for productive meetings. What makes them work is the sequence: an invite with an expected outcome, clear decisions said out loud, notes checked the same day, action items moved to where people plan their week, and one place where what's still open stays visible between meetings."
+      },
+      {
+        type: "h2",
+        text: "A 30-minute setup checklist"
+      },
+      {
+        type: "p",
+        text: "If you run a team on Workspace, this is a one-time setup that pays off from the next meeting:"
+      },
+      {
+        type: "ol",
+        items: [
+          "For each recurring meeting, create a running doc and attach it to the Calendar event.",
+          "Add one line to each recurring event's description: what this meeting is for and what it should produce.",
+          "Turn on note-taking for the recurring meetings where it's appropriate, and agree with the team when it's off (1:1s, sensitive topics).",
+          "Create the team's decision log in a shared Sheet, with the columns above, and pin it in the team's Chat space.",
+          "Agree on one rule: whoever runs a meeting checks the notes and moves action items to Tasks the same day.",
+          "Set your Calendar's default meeting length and buffer so meetings end a few minutes early."
+        ]
+      },
+      {
+        type: "h3",
+        text: "What a week looks like with this setup"
+      },
+      {
+        type: "p",
+        text: "Monday's product sync has a running doc attached to the event and a one-line goal: decide the onboarding changes for January. Notes are on. The meeting ends with a one-minute read-back: two decisions, four action items, one open question about pricing for small teams. By Monday afternoon, the person who ran it has checked the notes, moved the four action items to Tasks with dates, added the two decisions to the team's Sheet and posted a short summary in the Chat space."
+      },
+      {
+        type: "p",
+        text: "The next Monday, the running doc opens with last week's items: three done, one blocked, and the pricing question still open, now with an owner. The meeting starts from there instead of from a blank page. Nothing in this week needed a new tool, only ten minutes after the meeting and the discipline to do them every time."
+      },
+      {
+        type: "h2",
+        text: "Where the built-in tools stop"
+      },
+      {
+        type: "p",
+        text: "This setup works, but it depends on people doing the after-meeting steps every time. It tends to slip in exactly the weeks when it matters most: too many meetings, too little time. The gaps are predictable:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Copying action items from notes to Tasks is manual, so it's the first step to be skipped.",
+          "Nothing carries open items from one session of a meeting into the next unless someone does it.",
+          "A question raised in one meeting and answered in another stays open in the first one's notes.",
+          "Notes inherit the organiser's sharing settings, so check who can see a doc before anything personal or sensitive goes into it."
+        ]
+      },
+      {
+        type: "p",
+        text: "That's the part Corteza automates for teams on Google Workspace. It reads each Google Meet transcript or Gemini notes, with no bot in the call, and keeps the decisions, action items, open questions and risks, each with the meeting it came from. Your own action items with a due date can go to Google Tasks so they appear on Google Calendar, and a morning email lists what's due plus, with calendar access, what's still open from earlier sessions of today's meetings. Transcripts aren't stored, only the outcomes."
+      },
+      {
+        type: "cta",
+        text: "Corteza connects Google Meet, Gemini notes, Calendar and Tasks into one follow-through loop. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
+  {
+    slug: "ai-meeting-assistant-follow-through",
+    title: "AI Meeting Assistants Take Notes. Who Does the Follow-Through?",
+    description: "AI meeting assistant follow-through: what note-takers do well, where follow-up breaks after the call, and what to look for in a tool that closes the loop.",
+    date: "2026-11-26",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: "Gemini takes the notes. Corteza turns them into action items with owners and due dates, and each person gets a morning email with what's due.",
+    content: [
+      {
+        type: "p",
+        text: "The AI notes from Thursday's planning meeting are excellent: a clean summary, nine action items, even who said what. By the following Thursday, nobody has opened them. Three of the nine items are done, two were quietly dropped, and four are waiting for someone to remember them. That's the gap in AI meeting assistant follow-through: the tools have become very good at writing down what happened, and the work that comes after the call still depends on people remembering."
+      },
+      {
+        type: "p",
+        text: "This post covers what AI meeting assistants do well, where follow-through breaks, the three kinds of tools teams use after a meeting, and what to look for if you want the loop to actually close."
+      },
+      {
+        type: "h2",
+        text: "What AI meeting assistants do well"
+      },
+      {
+        type: "p",
+        text: "Today's assistants come in a few forms: built into the meeting platform, like Gemini in Google Meet; separate note-takers that join the call as a participant; and recorder apps that run on your own computer. Whatever the form, most of them now do the same core job well:"
+      },
+      {
+        type: "ul",
+        items: [
+          "A transcript, so nobody has to type during the meeting.",
+          "A summary that someone who missed the call can read in two minutes.",
+          "A list of suggested action items and decisions, often with names attached.",
+          "Search within a meeting, or across a library of past recordings."
+        ]
+      },
+      {
+        type: "p",
+        text: "That's a real improvement. A few years ago, most internal meetings had no notes at all. For anyone who missed a call, or needs to check what was actually said, they're genuinely useful."
+      },
+      {
+        type: "h2",
+        text: "Where follow-through breaks"
+      },
+      {
+        type: "p",
+        text: "The trouble starts once the meeting ends, and it's mostly structural:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Notes are per meeting. Each call produces its own document. Last week's action items stay in last week's notes.",
+          "Nobody confirms what was captured. An AI-suggested action item may have the wrong owner, or not be a commitment at all. Without a quick review, nobody trusts the list.",
+          "Nothing reaches the owner. An item in a document doesn't remind anyone. It waits to be read.",
+          "Nothing connects meetings. A question raised on Monday and answered on Thursday lives in two documents, and neither knows about the other.",
+          "Nothing gets closed. Done items, dropped items and decisions that replace older ones all look the same in a pile of notes."
+        ]
+      },
+      {
+        type: "p",
+        text: "None of this is a flaw in the note-taking. It's a different job. Notes record a meeting; follow-through tracks what happens next, across many meetings and many people."
+      },
+      {
+        type: "h2",
+        text: "Three kinds of tools after the meeting"
+      },
+      {
+        type: "ul",
+        items: [
+          "Note-takers capture what was said. Strong on transcripts and summaries; usually weak on what happens after the document is written.",
+          "Task trackers, like the project tools teams already use, hold the work once it's there. Strong on execution; they depend on someone copying items in, and they don't know what was decided or what's still an open question.",
+          "A follow-through layer sits between the two. It takes outcomes from meetings (decisions, action items, open questions, risks), confirms them, puts them in front of the right person, carries what's open into the next meeting, and closes things when they're done or replaced."
+        ]
+      },
+      {
+        type: "p",
+        text: "Most teams have the first two and do the third by hand, when they do it at all. The manual version usually lives with one conscientious person, the team lead or a project manager, and it stops the week that person is on holiday."
+      },
+      {
+        type: "h3",
+        text: "The same meeting, a week later, two ways"
+      },
+      {
+        type: "p",
+        text: "With notes only: the planning meeting's document sits in the organiser's Drive. On Wednesday, Ana asks in the team channel whether anyone sent the revised quote to the customer. Nobody is sure. Someone opens the notes, finds the item, sees it was assigned to Diego, and pings him. Diego had read it as Marta's. The quote goes out Thursday, a week late."
+      },
+      {
+        type: "p",
+        text: "With follow-through: Diego confirmed the item as his on Thursday afternoon, it showed up in his morning email on Monday with its due date, and it was the first line of the open items when the planning meeting started again. It went out Tuesday. Same meeting, same notes; the difference is everything that happened after."
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "AI meeting assistants solve the writing. Follow-through is a separate job: confirming what was agreed, getting each item to its owner, carrying open items into the next meeting, and closing things when they're done. Judge tools on that second job, not only on the quality of their notes."
+      },
+      {
+        type: "h2",
+        text: "What to look for in follow-through"
+      },
+      {
+        type: "p",
+        text: "If you're evaluating tools, or deciding whether your current setup is enough, these are the questions that matter after the call:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Does it separate decisions, action items, open questions and risks, or is everything one list?",
+          "Does each item show where it came from, ideally with the words that were said, so you can check it quickly?",
+          "Is there a quick review step to confirm or dismiss what the AI captured?",
+          "Does each owner see their own items without opening meeting notes, in an email, their calendar or their task list?",
+          "Before a recurring meeting, does it show what's still open from the previous sessions?",
+          "Can a new decision close the questions and action items it settles?",
+          'Can you ask across all meetings, like "What did we decide about pricing?", and get an answer with sources?'
+        ]
+      },
+      {
+        type: "h3",
+        text: "And the privacy questions"
+      },
+      {
+        type: "ul",
+        items: [
+          "Does a bot join the call, or does it work from what your meeting platform already produces?",
+          "Are full transcripts stored, or only the outcomes?",
+          "Who can see what? Can colleagues see each other's meetings, and how are sensitive topics such as performance or pay handled?",
+          "Does it work with the meeting tool your team actually uses?"
+        ]
+      },
+      {
+        type: "h3",
+        text: "How to test a tool in two weeks"
+      },
+      {
+        type: "ol",
+        items: [
+          "Pick two recurring meetings with real decisions in them, not a demo.",
+          "After each meeting, check what the tool captured against what you remember. Count the corrections.",
+          "Watch whether owners hear about their items without being chased.",
+          "At the second session of each meeting, check whether last time's open items were in front of you before it started.",
+          "At the end, ask one question: did fewer things fall through than usual?"
+        ]
+      },
+      {
+        type: "h2",
+        text: "Doing it without another tool"
+      },
+      {
+        type: "p",
+        text: "A lot of follow-through can be done with habits and the notes you already have. Close each meeting by reading back the action items with one owner and a date. Copy them the same day into the list where your team plans work. Start the next meeting with what's still open. It works, as long as someone does it every time."
+      },
+      {
+        type: "link",
+        text: "Why action items from meetings get forgotten, and a simple system to close them.",
+        href: "/blog/meeting-action-items-not-getting-done",
+        linkLabel: "Why meeting action items don't get done"
+      },
+      {
+        type: "link",
+        text: "What Gemini's meeting notes capture, what they miss, and a routine to turn them into follow-through.",
+        href: "/blog/gemini-take-notes-for-me",
+        linkLabel: "Gemini Take notes for me: what it captures and what it misses"
+      },
+      {
+        type: "h2",
+        text: "Where Corteza fits"
+      },
+      {
+        type: "p",
+        text: `Corteza is a follow-through layer for teams on Google Meet. It reads each meeting's transcript or Gemini notes, with no bot in the call, and keeps the decisions, action items, open questions and risks, each with the meeting it came from and a short quote. You confirm or dismiss what it found. Each person gets a morning email with their due and overdue items and, with calendar access, what's still open from earlier sessions of today's meetings; action items can also go to Google Tasks so they show on Google Calendar. Typing "We decided not to pursue X" closes the questions and action items it settles once you confirm. Transcripts aren't stored, only the outcomes, and people matters stay visible only to the person whose meeting it was.`
+      },
+      {
+        type: "cta",
+        text: "Keep your notes. Let Corteza handle the follow-through from your Google Meet meetings. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
+  {
+    slug: "how-to-write-a-decision-record",
+    title: "How to Write a Decision Record (With Examples)",
+    description: "How to write a decision record people understand months later: the parts it needs, before-and-after examples, and the mistakes that make records useless.",
+    date: "2026-11-23",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: "Corteza writes these records for you from Google Meet: each decision as a short headline with its why, the meeting it came from and a quote as evidence.",
+    content: [
+      {
+        type: "p",
+        text: `Eight months later, someone finds the entry in the team's decision log: "Pricing: discussed at length, going with option B." Option B of what? Why? Who decided, and does it still hold? The record exists, and it answers none of the questions it was written for. Knowing how to write a decision record is a small skill, but it's the difference between a log people trust and one they stop opening.`
+      },
+      {
+        type: "p",
+        text: "This guide covers what a good decision record contains, shows before-and-after examples for three kinds of decisions, and lists the writing habits that make records useful months later."
+      },
+      {
+        type: "h2",
+        text: "The test a decision record has to pass"
+      },
+      {
+        type: "p",
+        text: "A decision record is written for a reader who wasn't in the room: a new hire, someone from another team, or you in six months. A good one lets that reader answer five questions in under a minute:"
+      },
+      {
+        type: "ul",
+        items: [
+          "What exactly was decided?",
+          "Why?",
+          "What else was considered, and why wasn't it chosen?",
+          "Who owns it, and when was it decided?",
+          "Is it still valid?"
+        ]
+      },
+      {
+        type: "p",
+        text: "If any of those needs a conversation with someone who was there, the record isn't finished. The question most records skip is the last one: almost none of them say how a reader would know the decision has since been replaced."
+      },
+      {
+        type: "h2",
+        text: "The parts of a good decision record"
+      },
+      {
+        type: "ul",
+        items: [
+          'Title: the decision itself, as a short phrase. "Annual plans get a 15% discount", not "Pricing".',
+          "Context: one to three sentences on why this needed deciding now.",
+          "Decision: one sentence, specific enough to act on, including its scope and any exceptions.",
+          "Reasons: the two or three that actually carried the decision.",
+          "Alternatives: what else was on the table, and why each lost.",
+          "Owner and date: one name, and when it was decided.",
+          "Status: proposed, active, superseded (by which record) or reversed.",
+          "Source: a link to the meeting, document or thread where it happened."
+        ]
+      },
+      {
+        type: "p",
+        text: "For bigger decisions, two optional fields earn their place: consequences (what changes, what gets harder) and a review date for decisions you already expect to revisit, like pricing experiments or temporary policies."
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "Write every decision record for someone who wasn't there. State the decision as one specific sentence, keep the two or three reasons that carried it, record the alternatives you rejected, and name an owner. If a reader has to ask someone what it means, it isn't done."
+      },
+      {
+        type: "h2",
+        text: "Decision record examples: before and after"
+      },
+      {
+        type: "h3",
+        text: "A product decision"
+      },
+      {
+        type: "p",
+        text: 'Before: "Pricing: discussed at length, going with option B."'
+      },
+      {
+        type: "p",
+        text: 'After: "Annual plans get a 15% discount, new customers only, from January 1. Context: churn on monthly plans is our biggest revenue risk going into Q1. Reasons: annual commitments reduce churn, and 15% matches what customers already ask for in negotiations. Rejected: 20% (too much margin for the expected uplift), discounts for existing customers (revisit in Q2 once we see the uptake). Owner: Laura. Decided: leadership meeting, November 12. Status: active."'
+      },
+      {
+        type: "h3",
+        text: "A process decision"
+      },
+      {
+        type: "p",
+        text: 'Before: "On-call: agreed to change the rotation."'
+      },
+      {
+        type: "p",
+        text: `After: "On-call rotates weekly instead of daily, starting with the sprint of December 1. Context: daily handovers caused two missed incidents last month. Reasons: fewer handovers, and a full week gives the person on call time to follow up on what they see. Rejected: keeping daily rotation with a handover checklist (tried in October, didn't stick). Owner: Diego. Decided: engineering sync, November 18. Status: active, review after six weeks."`
+      },
+      {
+        type: "h3",
+        text: "A tool decision"
+      },
+      {
+        type: "p",
+        text: `Before: "Analytics: we'll keep the current tool for now."`
+      },
+      {
+        type: "p",
+        text: `After: "We stay on our current analytics tool until the end of Q1, and don't start a migration this quarter. Context: the contract renews in April, and two alternatives were evaluated. Reasons: neither alternative covers the funnel reports sales relies on, and a migration during the Q1 launch is too risky. Rejected: switching now (cost and risk), building our own reports (no capacity). Owner: Marta. Decided: product review, November 20. Status: active; decide renewal by March 1."`
+      },
+      {
+        type: "p",
+        text: "Notice what the rewrites have in common. Each one names its scope, its date and its owner. Each one keeps the rejected options. And each one is still under 120 words."
+      },
+      {
+        type: "h3",
+        text: "A decision record template to copy"
+      },
+      {
+        type: "ul",
+        items: [
+          "Decision: [what was decided, in one sentence, with scope and start date]",
+          "Context: [why this needed deciding now, in one to three sentences]",
+          "Reasons: [the two or three that carried it]",
+          "Rejected: [each alternative, and why it lost]",
+          "Owner: [one name] \xB7 Decided: [meeting or document, date]",
+          "Status: [proposed / active / superseded by \u2026 / reversed] \xB7 Review: [date or trigger, if any]"
+        ]
+      },
+      {
+        type: "p",
+        text: "Who writes it matters less than when. In most teams it works best if whoever ran the meeting drafts it the same day and the decision owner checks it. The owner knows the reasons best; the person running the meeting knows what was actually said."
+      },
+      {
+        type: "h2",
+        text: "Writing habits that make records useful"
+      },
+      {
+        type: "ul",
+        items: [
+          `Write the decision as something someone could act on. "Going with option B" can't be acted on; "Annual plans get a 15% discount from January 1" can.`,
+          "Name the scope and the exceptions. Most later confusion comes from scope: new customers or all of them, this team or every team, this quarter or for good.",
+          'Use numbers and dates instead of adjectives. "Soon" and "significant" age badly.',
+          'Record the losing argument fairly. If someone reading it later thinks "they never considered X", the record has failed, even if X was discussed for an hour.',
+          'Separate what you knew from what you assumed. "We expect uptake to be at least 10%" tells a future reader what to check.',
+          "Keep it short. If a record needs more than 200 words, the details belong in a linked document."
+        ]
+      },
+      {
+        type: "h2",
+        text: "Common mistakes"
+      },
+      {
+        type: "ul",
+        items: [
+          "Summarising the discussion instead of stating the decision. Records are not minutes.",
+          "Leaving out the alternatives. This is the part that stops the same debate from happening again.",
+          `"We'll revisit later" without a date or a trigger. Say when, or what would make you reopen it.`,
+          "Editing an old record when the decision changes. Mark it superseded and write a new one, so the history stays honest.",
+          "Hiding uncertainty. A decision made with open questions is fine; say which questions, and who is chasing them."
+        ]
+      },
+      {
+        type: "p",
+        text: "Write the record the same day, while the reasons are still fresh. A short, accurate record written in ten minutes beats a polished one written from memory a week later."
+      },
+      {
+        type: "link",
+        text: "Need a place to put your records? The free template has these fields ready, as an Excel file or a version for Notion and Google Docs.",
+        href: "/decision-log-template",
+        linkLabel: "Get the free decision log template"
+      },
+      {
+        type: "link",
+        text: "For significant technical choices, architecture decision records add a deeper format. When to use each.",
+        href: "/blog/architecture-decision-records",
+        linkLabel: "Architecture decision records vs a team decision log"
+      },
+      {
+        type: "h2",
+        text: "Getting the first draft written for you"
+      },
+      {
+        type: "p",
+        text: "The hardest part of decision records is starting them at all, right after a meeting that ran over. For teams on Google Meet, Corteza writes the first draft. It reads each meeting's transcript or Gemini notes, with no bot in the call, and captures every decision as a short headline with a one-line why, the owner when it was stated, and the quote from the meeting it came from. You confirm or dismiss each one, and the record keeps a link back to the meeting where it was decided."
+      },
+      {
+        type: "cta",
+        text: "Corteza drafts a decision record for every decision in your Google Meet meetings, with the evidence attached. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
+  {
+    slug: "cost-of-unproductive-meetings",
+    title: "The Cost of Unproductive Meetings: How to Measure and Fix It",
+    description: "The cost of unproductive meetings goes beyond salaries. How to calculate what your meetings cost, measure what they produce, and fix the ones without outcomes.",
+    date: "2026-11-19",
+    readTime: "6 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: "Corteza lists each of your Google Meet meetings with what came out of it: decisions, action items, open questions and risks. Meetings that end in nothing become easy to spot.",
+    content: [
+      {
+        type: "p",
+        text: "Every Tuesday, eight people spend an hour in the product sync. Afterwards, everyone agrees it was a good discussion. But if you ask what changed because of it, what was decided, who is doing what by when, the answer is often: nothing in particular. The cost of unproductive meetings isn't the hour itself. It's an hour of eight people's time that produced no outcome anyone can point to."
+      },
+      {
+        type: "p",
+        text: "Headline numbers about meeting waste are everywhere, and they vary wildly. This post skips them. Instead, it shows how to calculate what your own meetings cost, how to measure what they produce, and what to change in the ones that produce nothing."
+      },
+      {
+        type: "h2",
+        text: "How to calculate the cost of a meeting"
+      },
+      {
+        type: "p",
+        text: "The direct cost is simple arithmetic: the number of attendees, times their average hourly cost, times the meeting's length in hours. To get an hourly cost, divide an annual salary by the hours actually worked in a year, roughly 1,700 to 2,000 depending on the country, and add something for employer costs if you want to be thorough."
+      },
+      {
+        type: "p",
+        text: "An example with round numbers: eight people at an average of \u20AC60 an hour, in a one-hour weekly meeting, cost \u20AC480 a meeting. Over 48 working weeks, that's about \u20AC23,000 a year for one recurring meeting. Most teams have several."
+      },
+      {
+        type: "h3",
+        text: "The costs that don't show up in the formula"
+      },
+      {
+        type: "ul",
+        items: [
+          "Preparation: the time people spend getting ready, or should spend and don't.",
+          "Context switching: a meeting in the middle of the morning breaks the longest block of focused time most people get.",
+          'Waiting: work that pauses until "we discuss it on Tuesday", sometimes for a week.',
+          "Rework: decisions that weren't clear get made again, or implemented two different ways.",
+          "Lost follow-through: action items nobody owns, and open questions that resurface a month later as blockers."
+        ]
+      },
+      {
+        type: "p",
+        text: "The last two are usually the largest, and they're invisible in any calendar report. A meeting that ends without clear outcomes doesn't just waste its own hour; it creates more meetings."
+      },
+      {
+        type: "h2",
+        text: "The real problem: meetings without outcomes"
+      },
+      {
+        type: "p",
+        text: `Expensive isn't the same as unproductive. A two-hour planning session with ten people is expensive, and can be worth every minute if it settles the quarter. A fifteen-minute call that ends with "let's sync again next week" is cheap, and still a waste.`
+      },
+      {
+        type: "p",
+        text: `So the useful question isn't "how much do our meetings cost?" but "what do they produce?" A meeting produces an outcome when it leaves behind at least one of these:`
+      },
+      {
+        type: "ul",
+        items: [
+          "A decision, stated clearly, with an owner.",
+          "An action item with one owner and a date.",
+          "An open question answered, or a risk assessed and handled.",
+          'A deliberate "no change": the group looked at something and agreed to leave it as it is.'
+        ]
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: 'Measure meetings by what they produce, not only by what they cost. A meeting that ends with clear decisions and owned action items is usually worth its price. A meeting that ends with "good discussion" is the expensive kind, however short it was.'
+      },
+      {
+        type: "h2",
+        text: "How to measure meeting productivity without a dashboard"
+      },
+      {
+        type: "p",
+        text: "You don't need software for a first picture. Four weeks and a spreadsheet are enough:"
+      },
+      {
+        type: "ol",
+        items: [
+          "List your recurring meetings and calculate the cost of each with the formula above.",
+          "For four weeks, write down after each meeting how many decisions, action items and answered questions it produced. Two minutes per meeting.",
+          "Divide cost by outcomes. A meeting that costs \u20AC480 and produces four outcomes costs \u20AC120 per outcome; one that produces none has an infinite cost per outcome, which is a clear enough signal.",
+          'Ask one question after each meeting: "Will you do anything differently this week because of this meeting?" Count the yeses.',
+          "Check follow-through: what share of last week's action items were done by this week? Outcomes that never happen don't count."
+        ]
+      },
+      {
+        type: "p",
+        text: "The numbers will be rough, and that's fine. The point is to compare meetings with each other. Within a month, most teams find one or two meetings that produce almost nothing, and one or two that carry most of the real decisions."
+      },
+      {
+        type: "h3",
+        text: "What a month of tracking might show"
+      },
+      {
+        type: "p",
+        text: "Take a team of eight with three recurring meetings. The Monday planning meeting (an hour, all eight people) produces three or four decisions and a handful of owned action items every week. The Tuesday product sync (an hour, eight people) produces a decision every other week, and most of its action items have no date. The Thursday stand-up (fifteen minutes, five people) produces almost nothing that isn't already in the tracker."
+      },
+      {
+        type: "p",
+        text: `The conclusion isn't "cancel the expensive one". Planning costs the most and is clearly worth it. The sync is the problem: it costs as much as planning and produces a fraction of the outcomes. The stand-up is cheap, but could be a written update. Two changes, turning the sync into a decisions-only meeting with an agenda and making the stand-up async, give the team back hours a week without losing anything that mattered.`
+      },
+      {
+        type: "h2",
+        text: "How to fix unproductive meetings"
+      },
+      {
+        type: "p",
+        text: "Once you know which meetings aren't producing outcomes, start with the one with the worst cost per outcome. Change one or two things, keep tracking for another two weeks, and check whether the outcomes went up. The fixes themselves are mostly simple:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Replace status rounds with written updates. If a meeting is mostly people reporting what they did, it can be a short written note read before the meeting, or instead of it.",
+          `Put the expected outcome in the invite. "We'll decide the Q1 launch date" tells people why they're there, and tells everyone afterwards whether it worked.`,
+          "Invite fewer people. Those who only need to know the result can get it in writing.",
+          "Shorten the default. Twenty-five or fifty minutes instead of thirty or sixty leaves room between meetings and keeps discussions tighter.",
+          "Start with what's still open from last time. It turns a series of meetings into a sequence that makes progress.",
+          "End with a read-back of decisions and action items, each with one owner and a date.",
+          "Cancel when there's nothing to decide. A recurring meeting with an empty agenda is an invitation to fill an hour."
+        ]
+      },
+      {
+        type: "link",
+        text: "A weekly meeting format that starts with what's still open and spends most of its time on decisions.",
+        href: "/blog/weekly-team-meeting-agenda",
+        linkLabel: "A weekly team meeting agenda that starts with what's open"
+      },
+      {
+        type: "h2",
+        text: "What not to do"
+      },
+      {
+        type: "ul",
+        items: [
+          "Don't measure only time. Cutting meeting hours without looking at outcomes can remove the meetings that actually move work forward.",
+          `Don't ban meetings wholesale. "No-meeting" policies tend to push decisions into long threads, which have their own costs.`,
+          "Don't turn it into a scorecard for people. The goal is to fix meetings, not to judge who runs them.",
+          "Don't ignore follow-through. A meeting full of decisions that nobody acts on is just a more convincing version of an unproductive one."
+        ]
+      },
+      {
+        type: "link",
+        text: "Why action items from meetings get forgotten, and a simple system to close them.",
+        href: "/blog/meeting-action-items-not-getting-done",
+        linkLabel: "Why meeting action items don't get done"
+      },
+      {
+        type: "h2",
+        text: "Seeing what each meeting produced"
+      },
+      {
+        type: "p",
+        text: "The step most teams skip is the second one: writing down what each meeting produced. For teams on Google Meet, Corteza does that part. It captures the decisions, action items, open questions and risks from each meeting's transcript or Gemini notes, with no bot in the call, and its Meetings view lists each of your meetings from the last 90 days with what came out of it. A meeting that keeps showing up with nothing next to it is the first one to fix."
+      },
+      {
+        type: "cta",
+        text: "Corteza shows what each of your Google Meet meetings actually produced, and keeps track of it afterwards. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
+  {
+    slug: "async-decision-making-remote-teams",
+    title: "Async Decision Making for Remote Teams: A Simple Process",
+    description: "Async decision making for remote teams: a short proposal, one owner, a feedback window and a default, so decisions get made without a meeting and stay findable.",
+    date: "2026-11-16",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: 'Corteza keeps the decisions from your Google Meet meetings searchable: ask "What did we decide about pricing?" and get the answer with its sources.',
+    content: [
+      {
+        type: "p",
+        text: "Half the team is in Madrid, the other half in Santiago. Someone asks in the team channel whether to move the release to Tuesday. Forty-seven replies and three days later, there are opinions, emoji, a side discussion about QA, and no decision. So someone books a call across two time zones to settle it in ten minutes. Async decision making for remote teams isn't hard because people are far apart. It's hard because a chat thread isn't a decision process."
+      },
+      {
+        type: "p",
+        text: "This post covers why async decisions stall, which decisions suit async and which don't, a simple six-step process that works in any tool, and how to make sure the result is written down where people will find it."
+      },
+      {
+        type: "h2",
+        text: "Why async decisions stall"
+      },
+      {
+        type: "ul",
+        items: [
+          "Nobody owns the decision. Everyone comments; nobody is responsible for closing it.",
+          "There's no deadline. Without one, the thread stays open until it's overtaken by events.",
+          "The ask isn't clear. Is this a request for ideas, for feedback on a proposal, or for approval?",
+          "The proposal gets buried. By reply twenty, the original question has scrolled out of view and the discussion has drifted.",
+          "Silence is ambiguous. Does no reply mean agreement, disinterest or not having seen it?",
+          "The result is never written down. Even when a decision happens, it lives in reply 38 of a thread nobody will find in a month."
+        ]
+      },
+      {
+        type: "h2",
+        text: "What to decide async, and what not to"
+      },
+      {
+        type: "p",
+        text: "Async works best for decisions where the options are reasonably clear and the people involved mostly need time to think and weigh in:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Good fit: choosing between a few defined options, approving a plan, changing a process, reversible product calls, anything that needs input from people in different time zones.",
+          "Poor fit: problems nobody has framed yet, decisions with strong disagreement or emotion, anything about specific people (performance, roles, pay), and genuine emergencies."
+        ]
+      },
+      {
+        type: "p",
+        text: "For the poor fits, a short call is usually faster and kinder. The process below still helps: it frames the call and makes sure the result is written down afterwards."
+      },
+      {
+        type: "h2",
+        text: "A simple async decision process"
+      },
+      {
+        type: "p",
+        text: "Six steps, in whatever tool your team already uses, a doc, a channel or an issue tracker:"
+      },
+      {
+        type: "ol",
+        items: [
+          "Write a short proposal. One page at most: the decision needed, the options, the recommendation and why. Put the question in the first line.",
+          "Name the owner and the reviewers. One person decides. List the few people who must weigh in, and mention them directly so they know it's on them.",
+          'Set a feedback window and a default. For example: "Feedback by Thursday 15:00 UTC. If there are no blocking concerns by then, we go with option B." Forty-eight hours is a common window that covers most time zone gaps.',
+          "Ask for explicit positions. Reviewers reply with one of three: agree, concern (it's fine, but here's a risk), or block (we shouldn't do this, and here's why). Discussion is welcome, but positions make the state of the decision readable at a glance.",
+          "The owner decides and posts it in the same place: what was decided, why, what changes for whom, and how concerns were handled.",
+          "Record it where decisions live, with a link to the discussion, so it doesn't stay buried in a thread."
+        ]
+      },
+      {
+        type: "h3",
+        text: "A proposal template"
+      },
+      {
+        type: "ul",
+        items: [
+          "Decision needed: one sentence, as a question.",
+          "Owner and reviewers: who decides, who must weigh in.",
+          "Context: why this needs deciding now, in three or four lines.",
+          "Options: two or three, each with its main trade-off.",
+          "Recommendation: which option and why.",
+          "Deadline and default: when feedback closes and what happens if nobody blocks.",
+          "Decision (filled in at the end): what was decided, by whom, on what date."
+        ]
+      },
+      {
+        type: "h3",
+        text: "The release date, done async"
+      },
+      {
+        type: "p",
+        text: 'Back to the team from the start. This time, Marta, the engineering lead, posts a proposal on Monday morning Madrid time: "Decision needed: do we move the release from Friday to Tuesday? I own it. Reviewers: Diego (QA), Ana (support). Context: two payment fixes land Thursday and QA needs a full regression pass. Options: ship Friday without the fixes, or ship Tuesday with them. Recommendation: Tuesday. Feedback by Wednesday 15:00 UTC; if nobody blocks, we move it."'
+      },
+      {
+        type: "p",
+        text: `Diego replies "agree". Ana replies "concern: two customers were promised Friday, I'll let them know". Nobody blocks. On Wednesday afternoon Marta posts the decision in the same thread and adds it to the team's decision log. Total time spent by the team: maybe fifteen minutes, spread across three days and two time zones, and no call.`
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "Async decisions work when each one has a written proposal, a single owner, a feedback deadline and a stated default. Without those four things, a thread is just a conversation, and conversations don't end on their own."
+      },
+      {
+        type: "h2",
+        text: "Making silence mean something"
+      },
+      {
+        type: "p",
+        text: 'The default is what turns silence from ambiguous into useful. If the proposal says "no blocking concerns by Thursday means we go ahead", then nobody has to chase a reply from people who are fine with it.'
+      },
+      {
+        type: "p",
+        text: "Two refinements make it fair. First, separate the reviewers who must respond from everyone else who may: for the named reviewers, the owner checks they've seen it before the deadline. Second, make blocking cheap but accountable: anyone can block, but a block comes with a reason and, ideally, an alternative."
+      },
+      {
+        type: "h2",
+        text: "When to switch to a call"
+      },
+      {
+        type: "p",
+        text: "Async isn't a religion. A simple rule avoids endless threads: if there's a block that two rounds of replies haven't resolved, or the discussion keeps reframing the problem, the owner books a short call with only the people needed. The call settles it; the decision still gets posted in writing, in the same place, for everyone who wasn't there."
+      },
+      {
+        type: "p",
+        text: "The reverse also applies. When a decision is made in a meeting, post it afterwards for the people who weren't in the room, and give them a short window, say 24 hours, to raise anything the meeting missed. That's what keeps hybrid teams from splitting into those who were in the call and those who weren't."
+      },
+      {
+        type: "h2",
+        text: "Common mistakes"
+      },
+      {
+        type: "ul",
+        items: [
+          'Asking an open question when you mean a proposal. "Thoughts on the release date?" invites brainstorming. "I propose Tuesday, objections by Thursday?" invites a decision.',
+          "Too many reviewers. If ten people must weigh in, it's not a decision, it's a survey.",
+          "Moving the deadline every time someone is busy. Extend it once, if you must, then decide.",
+          "Deciding in a DM. If the decision changes in a private conversation, post the change where the proposal is.",
+          "Not recording the outcome. The thread is the discussion; the decision belongs somewhere searchable."
+        ]
+      },
+      {
+        type: "link",
+        text: "Every async decision needs one owner. How to choose them, and what they're responsible for.",
+        href: "/blog/decision-ownership",
+        linkLabel: "Decision ownership: who owns a decision in a small team?"
+      },
+      {
+        type: "h2",
+        text: "One place for decisions, wherever they were made"
+      },
+      {
+        type: "p",
+        text: 'Remote teams make decisions in three places: in threads, in docs and in calls. If each place keeps its own record, nobody can answer "what did we decide?" without searching all three. A single decision log, with a link back to wherever the discussion happened, fixes that.'
+      },
+      {
+        type: "link",
+        text: "Why a record of decisions is different from meeting notes, and how to keep both without doing the work twice.",
+        href: "/blog/meeting-minutes-vs-decision-log",
+        linkLabel: "Meeting minutes vs decision log: why you need both"
+      },
+      {
+        type: "p",
+        text: 'For teams on Google Workspace, Corteza covers two of those places. It captures decisions, open questions and action items from Google Meet calls automatically, each with the meeting it came from and a short quote as evidence, and decisions made in Slack threads can be logged with /decision. Both end up in the same place, so "What did we decide about the release date?" has one answer, with its sources.'
+      },
+      {
+        type: "cta",
+        text: "Corteza keeps the decisions from your calls and threads in one searchable place, each with where it came from. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
+  {
+    slug: "decision-ownership",
+    title: "Decision Ownership: Who Owns a Decision in a Small Team?",
+    description: "Decision ownership in small teams: what a decision owner does, how DACI and RAPID handle it, and a simple way to name one owner for every decision that matters.",
+    date: "2026-11-12",
+    readTime: "6 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: "Corteza captures the owner of each action item from your Google Meet meetings, with the due date when it's stated, and each owner gets a morning email with what's due.",
+    content: [
+      {
+        type: "p",
+        text: "Product thinks marketing is deciding the new pricing page. Marketing is waiting for product to sign off. The founder assumes it shipped last week. Three smart people, one simple decision, and nothing has happened for a month. This is what missing decision ownership looks like in a small team: not conflict, just a gap where everyone reasonably assumes someone else has it."
+      },
+      {
+        type: "p",
+        text: "This post covers what a decision owner actually does, what frameworks like DACI and RAPID get right, a lighter version that suits teams of 10 to 100 people, and the mistakes that quietly undo it."
+      },
+      {
+        type: "h2",
+        text: "What decision ownership means"
+      },
+      {
+        type: "p",
+        text: "The owner of a decision is the one person who makes the call, after hearing the input that matters, and then answers for it. Three things come with the role:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Making the call, by a date, even when the information isn't perfect.",
+          "Saying it clearly: what was decided, why, and what it means for the people affected.",
+          "Being the person others go to if the decision needs revisiting."
+        ]
+      },
+      {
+        type: "p",
+        text: "Decision ownership isn't the same as doing the work. The person who decides to change the pricing page may not be the one who updates it. And it isn't automatically the most senior person in the room. In a healthy team, most decisions are owned by whoever is closest to the problem and will live with the consequences."
+      },
+      {
+        type: "h2",
+        text: "Why small teams struggle with it"
+      },
+      {
+        type: "p",
+        text: "Large organisations have the opposite problem: too many approvers. Small teams usually have too few named owners, for understandable reasons:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Everyone is in every meeting, so decisions default to consensus. When nobody objects, it feels decided, but nobody owns it.",
+          "The founder is the default decider for everything, which works at five people and becomes a bottleneck at twenty-five.",
+          "Roles change faster than titles. Who decides about onboarding now that there's a customer success lead, the product manager or the new lead?",
+          `"Let's decide async" means a thread that nobody closes.`,
+          "The last person to speak, or the most confident, ends up deciding by accident."
+        ]
+      },
+      {
+        type: "h2",
+        text: "What DACI and RAPID get right"
+      },
+      {
+        type: "p",
+        text: "There are several frameworks for assigning decision roles. Two of the best known:"
+      },
+      {
+        type: "ul",
+        items: [
+          "DACI: a Driver who moves the decision forward, one Approver who makes the final call, Contributors who give input, and Informed people who hear about the outcome.",
+          "RAPID, from Bain & Company: people who Recommend, Agree, Perform, give Input, and one person who Decides."
+        ]
+      },
+      {
+        type: "p",
+        text: "The details differ, but they share the part that matters: exactly one person has the final say on each decision. Everyone else contributes, agrees, executes or is informed, and knows which. RAPID's Agree role is worth borrowing on its own: it names the few people, often legal or finance, whose sign-off is genuinely required. Most decisions don't need one."
+      },
+      {
+        type: "p",
+        text: "For a small team, the full frameworks can feel like paperwork. A lighter version works for most decisions: one Owner, the people who give Input, and the people who need to be Informed. Three lines, written down before the discussion starts."
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "Every decision that matters needs exactly one named owner before the discussion starts: the person who will make the call by a date, say it clearly, and answer for it. Input from many people is good; ownership by many people is how decisions stall."
+      },
+      {
+        type: "h2",
+        text: "How to assign decision ownership"
+      },
+      {
+        type: "p",
+        text: "You don't need a matrix for every team. You need a habit for every decision that's worth more than a quick chat:"
+      },
+      {
+        type: "ol",
+        items: [
+          `Name the decision as a question. "Do we redesign the pricing page before the Q1 campaign?" is something someone can own. "Pricing page" isn't.`,
+          "Name the owner before discussing it. Pick the person closest to the problem who has the authority to act on it. If nobody has that authority, that's the first thing to fix.",
+          "Set a decide-by date. Without one, the decision drifts until it's made for you.",
+          "List who gives input. The owner asks them; they don't need to agree, but they need to be heard.",
+          "The owner announces the decision and the reason, in the meeting or in writing, to everyone affected.",
+          "Record it where people will look for it, with the owner's name next to it."
+        ]
+      },
+      {
+        type: "h3",
+        text: "An example"
+      },
+      {
+        type: "p",
+        text: `In a weekly leadership meeting, the pricing page comes up again. This time, the CEO stops the discussion: "Who owns this?" They agree it's Luc\xEDa, the head of marketing, because the page is part of her Q1 campaign. Input: product (what's changing in the plans) and sales (what customers ask about). Informed: the whole team. Decide-by: next Thursday. On Thursday, Luc\xEDa posts in the team channel: redesign the page before the campaign, with the new plan comparison; product reviews the copy by the 20th. The month-long stall ends in a week.`
+      },
+      {
+        type: "h2",
+        text: "Decision owner vs action item owner"
+      },
+      {
+        type: "p",
+        text: 'Both are called "owner", and that causes confusion:'
+      },
+      {
+        type: "ul",
+        items: [
+          "The decision owner decides what happens and answers for the choice. There's one per decision.",
+          "Action item owners do the work that follows. One decision usually creates several action items, each with its own owner and date.",
+          "The person who raised an open question is not necessarily its owner either. Someone still has to chase the answer."
+        ]
+      },
+      {
+        type: "p",
+        text: 'Keeping these apart makes follow-up much clearer. "Luc\xEDa decided; Diego updates the page by the 15th; product reviews the copy by the 20th" leaves no room for "I thought you had it".'
+      },
+      {
+        type: "link",
+        text: "Open questions need an owner too: how to track the questions and risks a meeting leaves behind.",
+        href: "/blog/tracking-open-questions-and-risks",
+        linkLabel: "How to track open questions and risks after meetings"
+      },
+      {
+        type: "h2",
+        text: "When a decision needs revisiting"
+      },
+      {
+        type: "p",
+        text: "Owners will sometimes be wrong, and that's fine. What matters is how decisions get reopened. A few rules help:"
+      },
+      {
+        type: "ul",
+        items: [
+          `Reopen for new information, not because someone missed the meeting. "I wasn't there" is a reason to explain the decision, not to remake it.`,
+          "Go through the owner. They can reopen it, or hand it to someone else.",
+          "Disagree and commit. Once the owner has decided, people who disagreed say so and then support it, instead of slowly working around it.",
+          "Record the change, with the reason. The new decision should point to the old one, so nobody finds the outdated version first."
+        ]
+      },
+      {
+        type: "h2",
+        text: "Common mistakes"
+      },
+      {
+        type: "ul",
+        items: [
+          'Two owners. "Ana and Diego will decide" means each waits for the other.',
+          "The owner is whoever raised it. Raising a problem shouldn't mean you're stuck with deciding it.",
+          "Ownership by committee. A group can give input; one person decides.",
+          "Hidden decisions. A call made in a DM, never announced, isn't a decision the team can follow.",
+          "No record. If nobody can find who decided and why, the decision will be made again, probably by someone else."
+        ]
+      },
+      {
+        type: "link",
+        text: "A lightweight way to write decisions down, owner included, without slowing the team down.",
+        href: "/blog/how-to-document-team-decisions-without-slowing-down",
+        linkLabel: "How to document team decisions without slowing down"
+      },
+      {
+        type: "h2",
+        text: "Keeping owners visible after the meeting"
+      },
+      {
+        type: "p",
+        text: `Naming an owner in the meeting is the easy part. Remembering it three weeks later is harder. For teams on Google Meet, Corteza captures decisions and action items from each meeting, with the meeting they came from, a short quote as evidence, and the owner and due date when they were said. You can ask "What's pending from Luc\xEDa?" and get the answer with its sources. And when an owner settles something, they can type the decision, like "We decided not to redesign the pricing page this quarter", and Corteza finds the open questions, risks and action items it settles, and closes them once they confirm.`
+      },
+      {
+        type: "cta",
+        text: "Corteza keeps the decisions from your Google Meet meetings with their evidence and, when it was said, their owner, so nobody has to ask who decided. Request early access to the private beta, free during the beta."
+      }
+    ]
+  },
   {
     slug: "tracking-open-questions-and-risks",
     title: "How to Track Open Questions and Risks After Meetings",
@@ -19,6 +1229,7 @@ var posts = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza captures open questions and risks from Google Meet with who raised them, shows how long each has been open and its next step, and lets you mark them answered or mitigated.",
     content: [
       {
         type: "p",
@@ -191,6 +1402,7 @@ var posts = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: `Corteza's morning email preps today's meetings with what's still open from their earlier sessions, so "open from last week" is already written before you start.`,
     content: [
       {
         type: "p",
@@ -357,6 +1569,7 @@ var posts = [
     readTime: "6 min read",
     category: "Engineering Leadership",
     author: "Cristian Tumani",
+    pitch: "For the decisions that never become an ADR, Corteza captures them from your Google Meet meetings, each with the meeting it came from and a quote as evidence.",
     content: [
       {
         type: "p",
@@ -535,6 +1748,7 @@ var posts = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza preps your recurring Google Meet meetings, 1:1s included: the morning email lists what's still open from your earlier sessions. People matters stay visible only to you.",
     content: [
       {
         type: "p",
@@ -719,6 +1933,7 @@ var posts = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza builds the decision log from your Google Meet transcripts and Gemini notes: decisions, action items, open questions and risks, each linked to the meeting it came from.",
     content: [
       {
         type: "p",
@@ -900,6 +2115,7 @@ var posts = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: "Corteza pulls the action items out of your Google Meet meetings with owners and due dates, and each owner gets a morning email with what's due and overdue.",
     content: [
       {
         type: "p",
@@ -1095,6 +2311,7 @@ var posts = [
     readTime: "6 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: `Corteza reads Gemini's "Take notes for me" notes after each Google Meet meeting and turns them into decisions and action items with owners and due dates.`,
     content: [
       {
         type: "p",
@@ -1291,6 +2508,7 @@ var posts = [
     readTime: "7 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza is a decision log for Google Meet: it reads each meeting's transcript or Gemini notes and saves the decisions, with no bot in the call.",
     content: [
       {
         type: "p",
@@ -1484,6 +2702,7 @@ var posts = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
+    pitch: 'Corteza keeps every decision from your Google Meet meetings. Before reopening a topic, ask "What did we decide about this?" and get the answer with its source.',
     content: [
       {
         type: "p",
@@ -1624,6 +2843,7 @@ var posts = [
     readTime: "7 min read",
     category: "Processes & Tools",
     author: "Cristian Tumani",
+    pitch: "Corteza documents the decisions from your Google Meet meetings without anyone writing them up: you only confirm or dismiss what it captured.",
     content: [
       {
         type: "p",
@@ -1812,6 +3032,7 @@ var posts = [
     readTime: "8 min read",
     category: "Engineering Leadership",
     author: "Cristian Tumani",
+    pitch: "New engineers can ask Corteza why things are the way they are: the decisions from your Google Meet meetings, each with its meeting and a quote as evidence.",
     content: [
       {
         type: "p",
@@ -2019,7 +3240,7 @@ ${SITE}/blog/${p.slug}` }] };
 });
 
 // src/lib/mcp/tools/product.ts
-import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@3.0.4";
+import { defineTool as defineTool2 } from "npm:@lovable.dev/mcp-js@3.6.2";
 
 // src/data/faq.ts
 var faqs = [
@@ -2113,5 +3334,5 @@ var mcp_default = defineMcp({
 });
 
 // lovable-mcp-supabase-entry.ts
-import { createSupabaseHandler } from "npm:@lovable.dev/mcp-js@3.0.4/stacks/supabase";
+import { createSupabaseHandler } from "npm:@lovable.dev/mcp-js@3.6.2/stacks/supabase";
 Deno.serve(createSupabaseHandler(mcp_default, { functionName: "mcp" }));

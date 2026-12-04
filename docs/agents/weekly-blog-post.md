@@ -30,6 +30,9 @@ pull request that Cristian approves** (merge = publish). Don't merge it yourself
    - 2–3 internal links (other posts, `/decision-log-template`), as `link` sections or in context.
    - Mention Corteza only where it genuinely helps, at most twice, plus one `cta` at the end. Only
      claims from `product-facts.md`. The post must be useful to someone who never uses Corteza.
+   - `pitch`: one or two sentences (under 40 words) on how Corteza helps with this post's exact problem,
+     shown in a box halfway through the article. Concrete, only claims from `product-facts.md`, no hype.
+     It doesn't count toward the two mentions.
 6. Voice: practical, specific, calm, a little dry humor at most; examples from real team situations
    (product, engineering, operations); no hype words ("revolutionize", "game-changer", "unlock").
 7. Add the post to `public/sitemap.xml` (same format as the other posts, `lastmod` today) and to the
