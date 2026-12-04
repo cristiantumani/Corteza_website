@@ -36,7 +36,9 @@ export function initAnalytics() {
   posthog.init(projectToken, {
     api_host: apiHost,
     autocapture: true,
-    capture_pageview: true,
+    // "history_change": also count pages opened inside the site (a click from the home or a blog post to
+    // /early-access); `true` counted only the first page loaded, so the funnel missed most form views
+    capture_pageview: "history_change",
     capture_pageleave: true,
     debug: import.meta.env.DEV,
     before_send: (event) => {

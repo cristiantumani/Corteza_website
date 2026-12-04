@@ -5,8 +5,9 @@ import Header from "@/components/landing/Header";
 import Footer from "@/components/landing/Footer";
 import { Button } from "@/components/ui/button";
 import SEO from "@/components/SEO";
+import { track } from "@/lib/analytics";
 
-const renderSection = (section: BlogSection, index: number) => {
+const renderSection = (section: BlogSection, index: number, slug: string) => {
   switch (section.type) {
     case "h2":
       return (
@@ -85,7 +86,7 @@ const renderSection = (section: BlogSection, index: number) => {
             {section.text}
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link to="/early-access">
+            <Link to="/early-access" onClick={() => track("cta_click", { cta: "request_early_access", location: "blog_post", slug })}>
               <Button variant="hero" size="lg">
                 Request early access
               </Button>
@@ -182,7 +183,7 @@ const BlogPost = () => {
 
           {/* Article body */}
           <article>
-            {post.content.map((section, index) => renderSection(section, index))}
+            {post.content.map((section, index) => renderSection(section, index, post.slug))}
           </article>
 
           {/* Bottom nav */}
