@@ -81,6 +81,8 @@ review agent (in the corteza.app repo) keeps it up to date. When in doubt, leave
   data in the US.
 - Meeting feedback or a scorecard for the organizer: it's on the roadmap, not built.
 - A mobile app.
+- That a new teammate (or anyone) can search decisions from meetings they weren't in: each person's
+  captures are private to them. Say instead that *you* have the answer and its source to share.
 - Prices, plans, customer names, customer counts, or statistics we don't have a source for.
 - Integrations other than Google Meet/Calendar/Drive/Tasks, Slack (input only), Jira linking, the
   Chrome extension, and the connector for AI assistants (MCP).
