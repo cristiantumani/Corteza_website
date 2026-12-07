@@ -185,7 +185,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: "cta",
-        text: "Keep using Gemini's notes. Let Corteza carry the decisions and open questions from one Google Meet meeting to the next. Request early access to the private beta, free during the beta.",
+        text: "Keep using Gemini's notes. Corteza keeps the decisions and open questions from every Google Meet meeting in one place, and puts what's still open in front of you before the next session. Request early access to the private beta, free during the beta.",
       },
     ],
   },
