@@ -25,6 +25,171 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "gemini-meeting-notes-decisions-section",
+    title: "Gemini's Decisions Section in Google Meet: How to Use It",
+    description:
+      "How to use the Decisions section in Gemini meeting notes: what each status means, and how to carry Aligned, Disagreed and Shelved items across meetings.",
+    date: "2026-12-07",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: "Corteza reads your Gemini notes and keeps each decision and open question with the meeting it came from. When a later decision settles a question, you can use it as the answer, in the same thread.",
+    content: [
+      {
+        type: "p",
+        text: "Tuesday's Gemini notes say: \"Pricing for small teams: Needs further discussion.\" The following Tuesday, a new notes document says: \"Starter plan at €9 per seat: Aligned.\" Is that the same topic, settled? Nobody checks, because the first note lives in last week's document. The Decisions section in Gemini meeting notes is a genuinely useful addition to Google Meet. Getting value from it depends on what you do with its statuses after the call.",
+      },
+      {
+        type: "p",
+        text: "This post explains what the Decisions section does, what each status should trigger, how to get cleaner decisions out of your meetings, and how to carry the statuses from one meeting to the next.",
+      },
+      {
+        type: "h2",
+        text: "What the Decisions section is",
+      },
+      {
+        type: "p",
+        text: "Since an update that started rolling out at the end of April 2026, Gemini's \"Take notes for me\" in Google Meet can include a Decisions section alongside the Summary, Next steps and Details. Each decision it detects gets one of four statuses: Aligned, Needs further discussion, Disagreed or Shelved. You can switch individual sections on or off from the notes menu during the call, and the change applies to that meeting.",
+      },
+      {
+        type: "p",
+        text: "The section started in English, and whether you have it depends on the meeting organiser's Workspace plan and your admin's settings. If it doesn't appear, that's the first thing to check.",
+      },
+      {
+        type: "link",
+        text: "Google's announcement of the Decisions section and the section toggles.",
+        href: "https://workspaceupdates.googleblog.com/2026/04/new-ways-to-customize-ai-generated-meeting-notes.html",
+        linkLabel: "Google Workspace Updates: New ways to customize AI-generated meeting notes",
+      },
+      {
+        type: "h2",
+        text: "What each status means, and what it should trigger",
+      },
+      {
+        type: "p",
+        text: "The statuses are more useful than they look. Most notes tools give you a flat list of \"decisions\"; these four tell you which ones are actually settled. Each one implies a different next step:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Aligned: the group agreed. Make sure it has an owner, write it into your decision log, and tell the people it affects who weren't in the meeting.",
+          "Needs further discussion: this isn't a decision yet; it's an open question. Give it an owner, a next step and a date, and put it on the next meeting's agenda.",
+          "Disagreed: there's a conflict, not a decision. Someone has to own it and decide by a date, or escalate it. Left alone, it tends to come back in a worse moment.",
+          "Shelved: the group chose not to act now. Record that explicitly, with the reason and what would make you reopen it, so it doesn't get re-proposed as a new idea next month.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Treat the statuses as a draft, too. The AI is labelling a conversation, and a confident tone can read as \"Aligned\" when people were only being polite. Check them the same day, while the meeting is still fresh.",
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "Each status in Gemini's Decisions section is a prompt for a different next step: Aligned needs an owner and a record, Needs further discussion is an open question with a date, Disagreed needs someone to decide, and Shelved needs a reason and a trigger to revisit.",
+      },
+      {
+        type: "h2",
+        text: "Getting cleaner decisions out of the meeting",
+      },
+      {
+        type: "p",
+        text: "The notes can only label what was actually said. A few habits make the Decisions section far more accurate:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Say the outcome and its status out loud: \"So we're aligned: starter plan at €9, Lucía owns the pricing page.\" Or: \"Let's shelve this until we have Q1 numbers.\"",
+          "Name an owner whenever something is agreed. A decision with no name attached is the first to get lost.",
+          "Finish one topic before starting the next. Decisions that interleave are harder for anyone, AI included, to separate.",
+          "Switch the section on for meetings where decisions are made, and think twice for 1:1s, interviews and anything sensitive.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "When not to rely on it",
+      },
+      {
+        type: "p",
+        text: "The Decisions section is a summary of a conversation, not a record of authority. For decisions with contractual, legal or financial weight, write the decision down yourself and have the owner confirm it. And for meetings where people speak several languages, check the notes more carefully: a section that started in English may handle mixed-language conversations less well.",
+      },
+      {
+        type: "h2",
+        text: "The gap: statuses don't carry across meetings",
+      },
+      {
+        type: "p",
+        text: "Every meeting produces its own notes document. That means the statuses live and die with that document:",
+      },
+      {
+        type: "ul",
+        items: [
+          "A \"Needs further discussion\" item never comes back on its own. If nobody copies it forward, it quietly disappears.",
+          "A later \"Aligned\" doesn't close the earlier open item. Both documents keep saying what they said.",
+          "\"Shelved\" items are the easiest to forget, because shelving feels like a conclusion.",
+          "Decisions about the same subject end up spread across several documents, often in different organisers' Drives.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Carrying statuses from one meeting to the next",
+      },
+      {
+        type: "p",
+        text: "Until that's automated, a short routine closes most of the gap:",
+      },
+      {
+        type: "ol",
+        items: [
+          "After each meeting, copy the Decisions section into the team's decision log, keeping the status and a link to the notes.",
+          "Move every \"Needs further discussion\" and \"Disagreed\" item to your open-questions list, with an owner and a next step.",
+          "Start the next meeting with that list. Ask of each item: answered, still open, or no longer relevant?",
+          "When something is later aligned, close the earlier entry and point it to the new one.",
+          "Once a month, read the shelved items. Some will be ready to reopen; most can stay shelved, now on purpose.",
+        ],
+      },
+      {
+        type: "p",
+        text: "It takes five to ten minutes per meeting. The payoff is that the statuses stop being a snapshot and become a history: you can see a topic move from open to aligned, and know which version is current.",
+      },
+      {
+        type: "h3",
+        text: "One topic across three meetings",
+      },
+      {
+        type: "p",
+        text: "Week 1, product sync: \"Pricing for small teams: Needs further discussion.\" It goes on the open-questions list, owned by Lucía, next step: get conversion numbers from the last two quarters. Week 2: the numbers aren't ready, and the item stays open with a new date. Week 3, leadership meeting: \"Starter plan at €9 per seat: Aligned.\" The decision goes into the log, Lucía owns the pricing page, and the open question from week 1 is marked answered, with a link to the new decision.",
+      },
+      {
+        type: "p",
+        text: "Three weeks later, a new sales lead asks why there's a starter plan. The log shows the decision, the question it settled and the meeting where it happened. Without the routine, they would have found a \"Needs further discussion\" in one document and an \"Aligned\" in another, with nothing to say they were the same topic.",
+      },
+      {
+        type: "link",
+        text: "How to keep one running list of what's decided across your Google Meet meetings.",
+        href: "/blog/google-meet-decision-log",
+        linkLabel: "Google Meet decision log: keep every decision findable",
+      },
+      {
+        type: "link",
+        text: "Every open question needs an owner and a next step. How to track them until they're answered.",
+        href: "/blog/tracking-open-questions-and-risks",
+        linkLabel: "How to track open questions and risks after meetings",
+      },
+      {
+        type: "h2",
+        text: "Letting the follow-through happen on its own",
+      },
+      {
+        type: "p",
+        text: "Corteza picks up where the Decisions section stops. It reads your Gemini notes and Meet transcripts after each meeting, with no bot in the call, and keeps decisions, open questions, action items and risks, each with the meeting it came from and a short quote. A question, its risks and the decisions about one subject stay together in a thread, each open question shows how long it has been open and its next step, and a decision in the thread can be used as its answer.",
+      },
+      {
+        type: "cta",
+        text: "Keep using Gemini's notes. Let Corteza carry the decisions and open questions from one Google Meet meeting to the next. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "onboarding-new-team-members-context",
     title: "Onboarding New Team Members: The Context Behind Decisions",
     description:
