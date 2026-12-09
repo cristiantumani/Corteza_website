@@ -33,7 +33,7 @@ export const posts: BlogPost[] = [
     readTime: "6 min read",
     category: "Team Productivity",
     author: "Cristian Tumani",
-    pitch: "Corteza keeps every decision from your Google Meet meetings with the meeting it came from and a quote, so a new teammate can ask \"Why did we choose this?\" and get the answer with its source.",
+    pitch: "Corteza keeps every decision from your Google Meet meetings with the meeting it came from and a quote, so when a new teammate asks \"Why did we choose this?\", you have the answer and its source ready to share.",
     content: [
       {
         type: "p",
@@ -3063,7 +3063,7 @@ export const posts: BlogPost[] = [
     readTime: "8 min read",
     category: "Engineering Leadership",
     author: "Cristian Tumani",
-    pitch: "New engineers can ask Corteza why things are the way they are: the decisions from your Google Meet meetings, each with its meeting and a quote as evidence.",
+    pitch: "Corteza keeps the decisions from your Google Meet meetings, each with its meeting and a quote as evidence, so you can answer a new engineer's \"why is it like this?\" with the source.",
     content: [
       {
         type: "p",
