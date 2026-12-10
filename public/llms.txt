@@ -12,6 +12,7 @@ After a meeting, Corteza follows every decision and commitment until it's done. 
 
 ## Blog
 
+- [How to Write a Meeting Recap Email (With Templates)](/blog/meeting-recap-email): The structure of a recap people read, four templates to copy, and the mistakes that bury action items.
 - [Gemini's Decisions Section in Google Meet: How to Use It](/blog/gemini-meeting-notes-decisions-section): What Aligned, Needs further discussion, Disagreed and Shelved should trigger, and how to carry them across meetings.
 - [Onboarding New Team Members: The Context Behind Decisions](/blog/onboarding-new-team-members-context): How to give new hires the context behind past decisions: a short context pack and a first-month plan.
 - [Google Workspace Meeting Productivity: A Follow-Through Setup](/blog/google-workspace-meeting-productivity): How to use Calendar, Meet, Gemini notes, Docs, Tasks and Chat in sequence so meetings end in decisions and action items that get done.
