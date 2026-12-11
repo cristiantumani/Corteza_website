@@ -25,6 +25,210 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "meeting-recap-email",
+    title: "How to Write a Meeting Recap Email (With Templates)",
+    description:
+      "How to write a meeting recap email people actually read: the structure, four templates to copy, and the mistakes that bury action items where nobody finds them.",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: "Corteza captures the decisions and action items from each Google Meet meeting, with owners and due dates when they're stated. Each owner then gets a morning email with what's due, even if nobody rereads the recap.",
+    content: [
+      {
+        type: "p",
+        text: "The recap arrives at 6 p.m.: six paragraphs, a summary of every topic, and, somewhere in paragraph four, \"Diego will look into the vendor contract.\" Diego skims it on his phone and misses that line. A good meeting recap email takes five minutes to write and thirty seconds to read, and its only real job is to make sure everyone leaves with the same version of what was decided and who does what.",
+      },
+      {
+        type: "p",
+        text: "This guide covers what a recap is for, a structure that works for almost any internal meeting, four templates you can copy, and the mistakes that make recaps easy to ignore.",
+      },
+      {
+        type: "h2",
+        text: "What a meeting recap email is for",
+      },
+      {
+        type: "p",
+        text: "A recap isn't minutes, and it isn't a summary of the discussion. It has three jobs:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Confirm what was decided, in words everyone can check against their own memory.",
+          "Put every action item in front of its owner, with a date.",
+          "Tell people who weren't there what changes for them.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Anything that doesn't serve one of those three can go in the linked notes instead. A useful test before sending: if someone who missed the meeting read only this email, could they act on it without asking anyone a question? If not, something important is missing or buried.",
+      },
+      {
+        type: "h2",
+        text: "The structure of a good recap",
+      },
+      {
+        type: "ol",
+        items: [
+          "A subject line people can search for later: \"Recap: product sync, Dec 9: launch date decided\" beats \"Notes\".",
+          "One line on what the meeting was for.",
+          "Decisions, as bullets, each one sentence with its owner.",
+          "Action items, one per line, in the form \"Owner: what, by when\".",
+          "Open questions, each with who is chasing the answer.",
+          "A link to the full notes, and the date of the next meeting if there is one.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Aim for under 150 words. If the recap needs more, the extra detail belongs in the notes, not the email.",
+      },
+      {
+        type: "callout",
+        label: "The key takeaway",
+        text: "A meeting recap email has three jobs: confirm decisions, put each action item in front of its owner with a date, and tell absent people what changes for them. Put decisions and action items first, keep it under 150 words, and send it the same day.",
+      },
+      {
+        type: "h2",
+        text: "Four meeting recap email templates",
+      },
+      {
+        type: "h3",
+        text: "1. Weekly team meeting",
+      },
+      {
+        type: "ul",
+        items: [
+          "Subject: Recap: team meeting, [date]",
+          "Decided: [decision], owner [name]. [Decision], owner [name].",
+          "Action items: [Name]: [what], by [date]. [Name]: [what], by [date].",
+          "Still open: [question], [name] is chasing it.",
+          "Notes: [link] · Next meeting: [date]",
+        ],
+      },
+      {
+        type: "h3",
+        text: "2. A meeting called to make one decision",
+      },
+      {
+        type: "ul",
+        items: [
+          "Subject: Decided: [the decision in a few words]",
+          "We decided [decision], starting [date]. Owner: [name].",
+          "Why: [one or two reasons]. We considered [alternative] and didn't choose it because [reason].",
+          "What changes: [who is affected and how].",
+          "Next steps: [Name]: [what], by [date].",
+        ],
+      },
+      {
+        type: "h3",
+        text: "3. When nothing was decided yet",
+      },
+      {
+        type: "ul",
+        items: [
+          "Subject: Recap: [topic], no decision yet",
+          "We didn't decide [question] today. What's missing: [information or person].",
+          "Next step: [Name] brings [what] by [date]. We'll decide at [meeting or date].",
+          "Meanwhile: [what stays as it is].",
+        ],
+      },
+      {
+        type: "p",
+        text: "This one is underused. A clear \"no decision yet, and here's why\" prevents people from acting on what they thought was decided. It also keeps the open question from quietly disappearing, because it now has a name and a date attached.",
+      },
+      {
+        type: "h3",
+        text: "4. A meeting with a customer or partner",
+      },
+      {
+        type: "ul",
+        items: [
+          "Subject: Following up: [topic], [date]",
+          "Thanks for the time today. To confirm what we agreed: [agreement].",
+          "On our side: [Name] will [what] by [date].",
+          "On your side: [what we're waiting for], by [date] if possible.",
+          "Anything I've got wrong? Just reply and I'll correct it.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "A filled-in example",
+      },
+      {
+        type: "p",
+        text: "Subject: Recap: product sync, Dec 9: Q1 launch on February 3. \"We met to settle the Q1 launch plan. Decided: the launch moves to February 3 so the payment fixes ship first; owner Marta. The starter plan stays at €9 per seat; owner Lucía. Action items: Diego: send the vendor the revised contract, by Friday. Ana: tell the two customers expecting a January date, by Wednesday. Lucía: update the pricing page copy, by Dec 18. Still open: whether we need a press release; Marta is checking with marketing. Notes are linked below. Next sync: Dec 16. Reply if I've got anything wrong.\" That's under 120 words, and every person named knows exactly what's theirs.",
+      },
+      {
+        type: "h2",
+        text: "Who sends it, and when to skip it",
+      },
+      {
+        type: "p",
+        text: "The person who ran the meeting usually sends the recap, because they already did the read-back at the end. For recurring meetings, some teams rotate the job so it doesn't always fall on the same person. Either works, as long as it's decided in advance; a recap that \"someone\" will send tends not to be sent.",
+      },
+      {
+        type: "p",
+        text: "Not every meeting needs one. A quick call that produced no decisions or action items doesn't need an email announcing that fact. But any meeting where something was decided, or where someone agreed to do something for someone else, does, even if it was only ten minutes long.",
+      },
+      {
+        type: "h2",
+        text: "Habits that make recaps work",
+      },
+      {
+        type: "ul",
+        items: [
+          "Send it the same day, ideally within an hour. A recap that arrives two days later competes with two days of new work.",
+          "Write it from the read-back at the end of the meeting. If someone read the decisions and action items aloud before closing, the recap is mostly copying.",
+          "Send it to the attendees and to anyone whose work changes. Nobody else needs it.",
+          "Invite corrections: \"Reply if I've got anything wrong.\" A wrong recap that nobody corrects becomes the official version.",
+          "If you use AI notes, edit them into the recap instead of forwarding them. A forwarded summary still leaves the reader to find the action items.",
+        ],
+      },
+      {
+        type: "link",
+        text: "Why action items get forgotten after meetings, and a simple system to close them.",
+        href: "/blog/meeting-action-items-not-getting-done",
+        linkLabel: "Why meeting action items don't get done",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "ul",
+        items: [
+          "Writing it like a transcript. \"First we discussed… then Ana raised…\" is history, not a recap.",
+          "Burying the action items. If the reader has to search for their name, the email has failed.",
+          "\"The team will…\" Action items need a person, not a group.",
+          "Dates like \"soon\" or \"next week\". Give a day.",
+          "One recap per topic. Five emails from one meeting get read less than one.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "What happens after the recap",
+      },
+      {
+        type: "p",
+        text: "Even a perfect recap is read once. The action items in it still need to reach their owners again, at the moment they're due, and the decisions need a home where people can find them in three months. That's why a recap works best next to a decision log: the email announces the decision, and the log keeps it.",
+      },
+      {
+        type: "link",
+        text: "Why a record of decisions is different from meeting notes, and how to keep both without double work.",
+        href: "/blog/meeting-minutes-vs-decision-log",
+        linkLabel: "Meeting minutes vs decision log: why you need both",
+      },
+      {
+        type: "p",
+        text: "For teams on Google Meet, Corteza handles that second part. It reads each meeting's transcript or Gemini notes, with no bot in the call, and keeps the decisions and action items, with owners and due dates when they were said and the quote they came from. Each owner gets a morning email with their due and overdue items, so the recap is a confirmation rather than the only reminder anyone gets.",
+      },
+      {
+        type: "cta",
+        text: "Write the recap. Let Corteza remind each owner of what's due, straight from your Google Meet meetings. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "gemini-meeting-notes-decisions-section",
     title: "Gemini's Decisions Section in Google Meet: How to Use It",
     description:
