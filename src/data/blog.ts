@@ -25,6 +25,221 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "recurring-meeting-audit",
+    title: "How to Run a Recurring Meeting Audit: Keep, Change or Cancel",
+    description:
+      "A step-by-step recurring meeting audit: list every series, check what each one produces, and decide to keep, change, merge, move to writing or cancel it.",
+    date: "2026-12-14",
+    readTime: "7 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: "Corteza's Meetings tab lists each of your Google Meet meetings from the last 90 days with the decisions, action items, questions and risks that came out of it, so step two of the audit is already written down.",
+    content: [
+      {
+        type: "p",
+        text: "Nobody remembers who created the Thursday \"alignment\" call. It started during a launch two years ago, the launch shipped, and the call stayed. Seven people still join every week, cameras off, half of them answering email. A recurring meeting audit is how you find meetings like that one: you go through every recurring series on the team's calendar and decide, one by one, whether to keep it, change it or cancel it.",
+      },
+      {
+        type: "p",
+        text: "Recurring meetings are the easiest kind to create and the hardest to end. A one-off meeting has to justify itself once; a weekly series justifies itself forever after a single click. This post walks through an audit you can run in an afternoon, with the questions to ask about each meeting, an example, and how to cancel a meeting without losing the things it was quietly doing.",
+      },
+      {
+        type: "h2",
+        text: "Why recurring meetings outlive their purpose",
+      },
+      {
+        type: "p",
+        text: "Most recurring meetings start for a good reason: a project kicks off, a new team forms, two groups keep stepping on each other. The reason goes away, but the series has no end date, so it keeps going. A few things keep it alive:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Cancelling feels like a statement. Ending someone's meeting can read as \"your meeting was useless\", so nobody does it.",
+          "Each instance is cheap to attend. One more hour never feels like the problem; forty of them a year does.",
+          "It does one small useful thing. A status meeting may exist mostly so one manager hears about blockers. That job is real, but it doesn't need eight people.",
+          "Nobody owns the calendar as a whole. Every meeting has an organizer; the team's week as a whole has no one.",
+        ],
+      },
+      {
+        type: "p",
+        text: "That last point is why an audit works better than good intentions. Someone has to look at all the recurring meetings together, once, and make decisions about them as a set.",
+      },
+      {
+        type: "h2",
+        text: "How to run a recurring meeting audit",
+      },
+      {
+        type: "p",
+        text: "Pick a team, or just your own calendar, and block two hours. You need the calendar, a spreadsheet or a doc, and whatever record you have of what each meeting decided. Then go through four steps.",
+      },
+      {
+        type: "h3",
+        text: "Step 1: List every recurring series",
+      },
+      {
+        type: "p",
+        text: "Open the calendar four weeks ahead and write down every meeting that repeats: weekly syncs, stand-ups, 1:1s, monthly reviews, the planning meeting, the \"office hours\" nobody visits. For each one, note the organizer, the attendees, the length and how often it happens. Multiply attendees by length by frequency and you get its hours per month; that number alone usually reorders the list.",
+      },
+      {
+        type: "h3",
+        text: "Step 2: Write down what each meeting is for, and what it produced",
+      },
+      {
+        type: "p",
+        text: "Two columns. The first is the meeting's purpose in one sentence, as the organizer would state it today: \"decide next week's priorities\", \"unblock the integration work\". If nobody can write that sentence, you've learned something already.",
+      },
+      {
+        type: "p",
+        text: "The second is what the last four instances actually produced: decisions made, action items with an owner, questions answered, risks raised. Not topics discussed; outcomes. If your team keeps notes, read them. If it doesn't, ask the organizer and the attendees separately and compare answers. The post on the cost of unproductive meetings explains this kind of outcome tracking in more detail, if you want to keep it going after the audit.",
+      },
+      {
+        type: "link",
+        text: "How to measure what your meetings cost and what they produce, without a dashboard.",
+        href: "/blog/cost-of-unproductive-meetings",
+        linkLabel: "Meetings without outcomes: how to measure and fix them",
+      },
+      {
+        type: "h3",
+        text: "Step 3: Ask five questions about each meeting",
+      },
+      {
+        type: "ol",
+        items: [
+          "Does it still have a purpose anyone can state? If not, it's a cancel candidate.",
+          "Does it produce outcomes, or only updates? Updates can usually be written; decisions usually need people in a room.",
+          "Does everyone invited need to be there? Count the people who spoke or decided something in the last four instances.",
+          "Is the frequency right? A weekly meeting that has nothing to decide every other week wants to be biweekly.",
+          "Does it overlap with another meeting? Two meetings with the same people and the same topics are one meeting.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Step 4: Decide: keep, change, merge, write or cancel",
+      },
+      {
+        type: "p",
+        text: "Every meeting gets exactly one of these verdicts:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Keep: clear purpose, regular outcomes, the right people. Leave it alone; it's earning its slot.",
+          "Change: useful but too long, too frequent or too crowded. Cut it to 30 minutes, make it biweekly, or make some attendees optional.",
+          "Merge: two meetings that overlap become one, with the combined agenda and fewer total hours.",
+          "Move to writing: a meeting that is mostly status updates becomes a short written update, with a meeting only when something needs deciding.",
+          "Cancel: no purpose, no outcomes, or a purpose that ended. End the series.",
+        ],
+      },
+      {
+        type: "callout",
+        label: "Key takeaway",
+        text: "Judge each recurring meeting by what its last four instances produced, not by how it feels to attend. A meeting that regularly ends with decisions and owned action items earns its slot; one that ends with \"good discussion\" needs to change or end.",
+      },
+      {
+        type: "h2",
+        text: "Example: a recurring meeting audit for an eight-person team",
+      },
+      {
+        type: "p",
+        text: "Take a product and engineering team of eight with five recurring meetings. Here's how an audit might go.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Monday planning (60 min, all eight, weekly). Produces three or four decisions and a handful of owned action items each week. Keep.",
+          "Daily stand-up (15 min, all eight). Useful on most days, but on Mondays it repeats planning. Change: skip it on Mondays.",
+          "Wednesday product sync (60 min, all eight, weekly). Mostly updates; in four weeks it produced one decision. Move to writing: a Tuesday written update, plus a 30-minute slot on Wednesday kept only for the weeks something needs deciding.",
+          "Thursday alignment call (45 min, seven people, weekly). Nobody can state its purpose; it was created for a launch that shipped. Cancel.",
+          "Monthly roadmap review (90 min, five people). Produces the quarter's big decisions. Keep, but send the pre-read two days before so the meeting is spent deciding.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Two keeps, one change, one move to writing, one cancel. Nothing dramatic, and the team gets back several hours per person per month. More importantly, the meetings that remain are the ones where things get decided.",
+      },
+      {
+        type: "h2",
+        text: "How to cancel a recurring meeting without losing what it did",
+      },
+      {
+        type: "p",
+        text: "Even a weak meeting usually does one useful thing on the side. Before you end the series, find that thing and give it a new home, or it will come back as a new meeting in three months.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Collect what's still open. List the action items, open questions and risks the meeting was carrying, and assign each one to an owner or to another meeting.",
+          "Name the replacement. Say where each job goes: \"blockers go in the Tuesday written update\", \"vendor questions go to the Monday planning agenda\".",
+          "Tell people why. A short message from the organizer (\"this meeting did its job during the launch; here's where its topics go now\") keeps it from feeling like a judgement.",
+          "End the series properly. In Google Calendar, delete or edit the series from the next instance with \"This and following events\", so past instances stay on the calendar for reference.",
+          "Set a check date. Four weeks later, ask whether anything fell through the gap. If something did, fix that one gap, not by bringing the whole meeting back.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The same handover applies when you merge two meetings or move one to writing. The first step matters most: open items left behind in a cancelled meeting don't close themselves. The post on action items that don't get done covers how to keep that list alive.",
+      },
+      {
+        type: "link",
+        text: "Why action items from meetings get forgotten, and a simple system to close them.",
+        href: "/blog/meeting-action-items-not-getting-done",
+        linkLabel: "Meeting action items not getting done",
+      },
+      {
+        type: "h2",
+        text: "Mistakes that make the audit fail",
+      },
+      {
+        type: "ul",
+        items: [
+          "Cutting by cost alone. The most expensive meeting is often the most useful one. Compare cost with what it produces.",
+          "Auditing other people's meetings without them. Each organizer should make the call on their own meeting, with the data in front of them.",
+          "Replacing meetings with nothing. Moving a status meeting to writing only works if the written update actually happens, at a fixed time, in a fixed place.",
+          "Cancelling 1:1s to save time. They rarely show up as \"productive\" in a list, but they're where problems surface early. Change their format before you change their existence.",
+          "Doing it once. New recurring meetings appear every month. Without a habit, the calendar fills back up by spring.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Make the audit a habit",
+      },
+      {
+        type: "p",
+        text: "The audit gets faster each time. Two small rules make it almost unnecessary:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Give new series an end date. When you create a recurring meeting for a project, end it with the project. Extending it later is one click; ending it later takes courage.",
+          "Repeat the audit every quarter. Thirty minutes at the start of each quarter, same four steps, same five questions.",
+          "Start each recurring meeting with what's still open from the last one. A meeting that opens with its own unfinished items shows quickly whether it's producing anything.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you keep the Monday planning meeting, it's worth looking at its format too. A weekly meeting that starts with what's still open from last week tends to stay in the \"keep\" column.",
+      },
+      {
+        type: "link",
+        text: "A weekly meeting format that starts with what's still open and spends most of its time on decisions.",
+        href: "/blog/weekly-team-meeting-agenda",
+        linkLabel: "Weekly team meeting agenda",
+      },
+      {
+        type: "h2",
+        text: "Seeing what each recurring meeting produced",
+      },
+      {
+        type: "p",
+        text: "The hardest part of the audit is step two, because most teams don't have a record of what their meetings produced. For teams on Google Meet, Corteza keeps that record: it captures the decisions, action items, open questions and risks from each meeting, and, with the optional calendar permission, the morning summary preps each of today's meetings with what is still open from its earlier sessions. When you sit down for the audit, each meeting's track record is already there.",
+      },
+      {
+        type: "cta",
+        text: "Corteza shows what each of your Google Meet meetings produced and keeps track of what's still open. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "meeting-recap-email",
     title: "How to Write a Meeting Recap Email (With Templates)",
     description:
