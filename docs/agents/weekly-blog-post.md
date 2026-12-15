@@ -2,8 +2,10 @@
 
 Runs every Monday and Thursday at 9:00 (Spain time, Europe/Madrid) as a scheduled Claude Code routine. Goal:
 two SEO-optimized, genuinely useful English articles per week on corteza.app/blog, plus a LinkedIn post to
-share each one. **For now every post goes through a
-pull request that Cristian approves** (merge = publish). Don't merge it yourself.
+share each one. **Every post goes through a pull request.** It merges on its own 24 hours after it opens
+(`.github/workflows/blog-auto-merge.yml`), once the Build check passes, unless Cristian adds the `hold`
+label, turns it into a draft or requests changes. Don't merge it yourself. After a merge, someone still
+clicks Publish in Lovable to put it live (an email reminds Cristian).
 
 ## Steps
 
@@ -13,7 +15,7 @@ pull request that Cristian approves** (merge = publish). Don't merge it yourself
 3. Pick the first unchecked topic in `docs/seo/topics.md`. Skip it (and say why in the PR) if an
    existing post already covers the same search intent. Also skip topics an **open** blog PR already
    took (`claude/blog-*` branches not yet merged: their `topics.md` marks them `[x]`), so two runs never
-   write the same post while Cristian hasn't merged the previous one.
+   write the same post while the previous one hasn't merged yet.
 4. Research briefly with web search: what currently ranks for the keyword, the questions people ask,
    and what those pages miss. Don't copy anyone; write something more useful. Cite sources only when you
    state a fact or number from them (as a "link" section or in the text), and never invent statistics.
@@ -45,7 +47,9 @@ pull request that Cristian approves** (merge = publish). Don't merge it yourself
    `npx tsc -p tsconfig.app.json --noEmit` and `npm run build` must pass. Don't commit `dist/`,
    lockfiles or `supabase/functions/mcp/index.ts` (the build regenerates it).
 10. Commit, push, and open a PR titled `Blog: <post title>` with: the keyword and intent, a 3-line
-    summary of the post, the sources used, and anything the reviewer should double-check.
+    summary of the post, the sources used, and anything the reviewer should double-check. Open the
+    description with one line: "Merges on its own 24 hours after this PR opens. Add the `hold` label to
+    stop it."
     Then a **LinkedIn post** section, ready to paste, in a ```` ```text ```` block: in English, in
     Cristian's first person, 80–150 words. Open with a concrete situation or a sharp line from the post
     (not "New blog post!"), give one or two useful takeaways so it's worth reading without clicking,
@@ -53,7 +57,7 @@ pull request that Cristian approves** (merge = publish). Don't merge it yourself
     words, no invented numbers, Corteza named at most once and only with claims from `product-facts.md`,
     at most 3 hashtags, no emoji walls.
     **Always end the PR description with the full post text**, so Cristian can read it on GitHub
-    (also on his phone) before merging. Put it in a collapsed section,
+    (also on his phone) before it merges. Put it in a collapsed section,
     `<details><summary><b>Read the full post</b></summary>` … `</details>`, converted from the
     `content` array to Markdown: `h2`/`h3` as `##`/`###`, lists as lists, the `callout` as a quote
     with its label in bold, each `link` as its text followed by a Markdown link (absolute

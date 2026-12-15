@@ -1,0 +1,89 @@
+# Weekly blog posts merge on their own 24 hours after their PR opens, unless Cristian holds them.
+#
+# A PR from a `claude/blog-*` branch merges when ALL of these hold:
+#   - it has been open for 24 hours or more;
+#   - it has no `hold` label, isn't a draft, and has no "changes requested" review;
+#   - the Build check passed on its latest commit, and it has no merge conflict.
+# To stop one: add the `hold` label (or turn the PR into a draft). Remove it to let it merge again.
+#
+# A merge made by this workflow doesn't start other workflows (GitHub's rule for its own token),
+# so the "publish in Lovable" reminder is sent from here, through the same Resend secret.
+name: Merge blog posts after 24 hours
+
+on:
+  schedule:
+    - cron: '23 * * * *' # every hour
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+
+concurrency:
+  group: blog-auto-merge
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge blog PRs that waited 24 hours
+        id: merge
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const DAY_MS = 24 * 60 * 60 * 1000;
+            const pulls = await github.paginate(github.rest.pulls.list, { owner, repo, state: 'open', base: 'main', per_page: 100 });
+            const merged = [];
+            for (const pr of pulls.filter(p => p.head.ref.startsWith('claude/blog-') && p.head.repo && p.head.repo.full_name === `${owner}/${repo}`)) {
+              const why = reason => core.info(`#${pr.number} waits: ${reason}`);
+              if (pr.draft) { why('draft'); continue; }
+              if (pr.labels.some(label => label.name === 'hold')) { why('hold label'); continue; }
+              if (Date.now() - Date.parse(pr.created_at) < DAY_MS) { why('open less than 24 hours'); continue; }
+
+              const reviews = await github.paginate(github.rest.pulls.listReviews, { owner, repo, pull_number: pr.number, per_page: 100 });
+              const latest = new Map();
+              for (const review of reviews) if (review.user) latest.set(review.user.login, review.state);
+              if ([...latest.values()].includes('CHANGES_REQUESTED')) { why('changes requested'); continue; }
+
+              const { data: full } = await github.rest.pulls.get({ owner, repo, pull_number: pr.number });
+              if (full.mergeable !== true) { why(`not mergeable (${full.mergeable_state})`); continue; }
+
+              const { data: checks } = await github.rest.checks.listForRef({ owner, repo, ref: full.head.sha, check_name: 'build', per_page: 100 });
+              if (!checks.check_runs.some(run => run.conclusion === 'success')) { why('Build check has not passed on the latest commit'); continue; }
+
+              try {
+                await github.rest.pulls.merge({ owner, repo, pull_number: pr.number, sha: full.head.sha, merge_method: 'merge' });
+              } catch (error) {
+                why(`merge refused: ${error.message}`);
+                continue;
+              }
+              await github.rest.issues.createComment({ owner, repo, issue_number: pr.number,
+                body: 'Merged automatically: open for 24 hours with no `hold` label, and the Build check passed. It goes live when someone clicks Publish in Lovable.' });
+              core.info(`#${pr.number} merged`);
+              merged.push(pr.title);
+            }
+            core.setOutput('titles', merged.join('\n'));
+
+      - name: Remind to publish in Lovable
+        if: ${{ steps.merge.outputs.titles != '' }}
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          TO: ${{ vars.PUBLISH_REMINDER_EMAIL || 'cristian@corteza.app' }}
+          TITLES: ${{ steps.merge.outputs.titles }}
+        run: |
+          if [ -z "$RESEND_API_KEY" ]; then
+            echo "RESEND_API_KEY is not set: no reminder sent"
+            exit 0
+          fi
+          FIRST=$(printf '%s\n' "$TITLES" | head -1)
+          jq -n --arg to "$TO" --arg first "$FIRST" --arg titles "$TITLES" '{
+            from: "Corteza <cristian@corteza.app>",
+            to: [$to],
+            subject: ("Publish in Lovable: " + $first),
+            text: ("Merged automatically after 24 hours on the corteza.app website:\n\n" + ($titles | split("\n") | map("  " + .) | join("\n")) + "\n\nIt is not live yet. Open the project in Lovable (https://lovable.dev/projects) and click Publish.\n")
+          }' | curl -sS --fail-with-body https://api.resend.com/emails \
+                 -H "Authorization: Bearer $RESEND_API_KEY" \
+                 -H "Content-Type: application/json" \
+                 --data @-
