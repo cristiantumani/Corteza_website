@@ -25,6 +25,191 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "disagree-and-commit",
+    title: "Disagree and Commit: How to Use It Without Silencing People",
+    description:
+      "What disagree and commit means, when it works, and how a small team can use it to move fast on decisions without burying the people who disagreed.",
+    date: "2026-12-17",
+    readTime: "7 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: "Corteza captures each decision from your Google Meet meetings with a one-line why and the quote it came from. Open questions and risks on the same subject stay in one thread, with who raised them.",
+    content: [
+      {
+        type: "p",
+        text: "The meeting has gone in circles for forty minutes. Half the team wants to ship the new onboarding flow next week; the other half wants another round of testing. Someone finally says, \"Okay, I still think it's too early, but I'll disagree and commit.\" Everyone nods, the meeting ends, and two weeks later the testing camp is quietly running its own experiment on the side. That's the gap this post is about: what disagree and commit actually means, and how to make it hold in a small team.",
+      },
+      {
+        type: "p",
+        text: "Used well, it lets a team decide quickly when it doesn't agree. Used badly, it becomes a polite way to tell people to stop talking. The difference is almost entirely in what happens before and after the phrase is said.",
+      },
+      {
+        type: "h2",
+        text: "What disagree and commit means",
+      },
+      {
+        type: "p",
+        text: "Disagree and commit is a simple agreement: people argue openly while a decision is being made, and once it's made, everyone supports it fully, including the people who argued against it. You keep your disagreement on record; you don't keep fighting the decision through your actions.",
+      },
+      {
+        type: "p",
+        text: "The idea is usually traced to Intel and Andy Grove, though Scott McNealy at Sun is also credited with a version of the phrase. It became widely known after Jeff Bezos wrote about it in Amazon's 2016 letter to shareholders, as a way to get fast decisions when there is conviction but not consensus. Amazon also lists \"Have Backbone; Disagree and Commit\" among its leadership principles: the backbone part, challenging decisions you disagree with, comes first.",
+      },
+      {
+        type: "link",
+        text: "Bezos's 2016 shareholder letter, where the phrase became widely known.",
+        href: "https://www.aboutamazon.com/company-news/2016-letter-to-shareholders",
+        linkLabel: "Amazon 2016 Letter to Shareholders",
+      },
+      {
+        type: "p",
+        text: "That order matters. The principle has two halves, and most teams that struggle with it have quietly dropped the first one.",
+      },
+      {
+        type: "h2",
+        text: "What disagree and commit is not",
+      },
+      {
+        type: "ul",
+        items: [
+          "Not a way to skip the discussion. If nobody got to disagree, nobody can commit; they can only comply.",
+          "Not a vote. A decision still needs one owner who decides. Disagree and commit is how everyone else behaves after that.",
+          "Not pretending to agree. The person who disagreed doesn't have to say they were wrong. They say they disagree, and that they'll make it work.",
+          "Not forever. A committed decision can still be revisited, at an agreed moment or when new information arrives. Revisiting is different from relitigating it in every meeting.",
+          "Not for everything. Ethical, legal or safety concerns aren't settled by \"I'll commit\". Those get escalated, not absorbed.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "When disagree and commit works",
+      },
+      {
+        type: "p",
+        text: "In small teams, it works when four things are true. If one of them is missing, saying the phrase won't fix it.",
+      },
+      {
+        type: "ol",
+        items: [
+          "There is a clear owner. Someone has the authority to decide, and everyone knows who. Without that, the loudest person or the most senior person decides by default, and the commitment is thin.",
+          "The disagreement was actually heard. The owner can restate the strongest version of the opposing view. If they can't, it wasn't heard; it was waited out.",
+          "Waiting costs more than being wrong. The decision is reversible, or the cost of another two weeks of debate is higher than the cost of picking the less-good option.",
+          "There's a way back. Everyone knows what would make the team reconsider: a date, a metric, a specific signal.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The first point is the one most small teams skip. If you haven't decided who owns which decisions, start there. The post on decision ownership covers how to assign it without building a bureaucracy.",
+      },
+      {
+        type: "link",
+        text: "Who owns a decision, and how small teams can make that clear before the argument starts.",
+        href: "/blog/decision-ownership",
+        linkLabel: "Decision ownership: accountability for decisions in small teams",
+      },
+      {
+        type: "h2",
+        text: "How to use disagree and commit in a small team",
+      },
+      {
+        type: "p",
+        text: "Here's a sequence that works for a team of five to fifty people, in a meeting or in writing.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Name the owner before the discussion. \"Lucía decides this one\" takes three seconds and changes how everyone argues.",
+          "Ask for disagreement out loud. \"Who thinks this is the wrong call, and why?\" Quieter people rarely volunteer it unprompted, especially to a manager.",
+          "Steelman the other side. The owner (or anyone) restates the best argument against the option they prefer. If the person who made it says \"yes, that's my point\", it was heard.",
+          "Decide, and say why. The owner states the decision and the main reason in one or two sentences.",
+          "Commit explicitly. People who disagreed say so: \"I disagree, and I'm committing.\" Saying it in the room makes it real, and makes the dissent visible instead of private.",
+          "Write down the decision, the dissent and the revisit trigger. Who disagreed and why, and what would make you look at it again.",
+        ],
+      },
+      {
+        type: "callout",
+        label: "Key takeaway",
+        text: "Disagree and commit only works if the disagreement is heard before the decision and written down after it. Decide with one owner, record who disagreed and why, agree what would make you revisit it, and then everyone executes as if it were their own call.",
+      },
+      {
+        type: "h3",
+        text: "What \"commit\" looks like day to day",
+      },
+      {
+        type: "p",
+        text: "Commitment shows in small behaviors, not in the meeting:",
+      },
+      {
+        type: "ul",
+        items: [
+          "You explain the decision to your own team as the team's decision, not as \"what they decided\".",
+          "You do your part on time and properly, not the minimum that lets you say \"I told you so\" later.",
+          "If you see evidence it's going wrong, you bring it to the owner, with data, instead of to the hallway.",
+          "You don't run a side project that quietly prepares the option you preferred.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "An example: the onboarding launch",
+      },
+      {
+        type: "p",
+        text: "Back to the team from the opening. Lucía, the product lead, owns the launch decision. Before deciding, she asks Marc, the engineer who wants more testing, to make his case. He says the new flow hasn't been tested with accounts that have more than one workspace, and those are the largest customers.",
+      },
+      {
+        type: "p",
+        text: "Lucía restates it: \"Your worry is that the biggest accounts hit a broken flow in their first week, and we find out from them.\" Marc agrees that's the point. She decides to ship next week anyway, for new single-workspace accounts only, because the old flow is costing sign-ups now. Multi-workspace accounts stay on the old flow until Marc's tests pass.",
+      },
+      {
+        type: "p",
+        text: "Marc says he'd still prefer to wait, and commits. The decision record reads: shipping next week for single-workspace accounts; Marc disagreed because of untested multi-workspace cases; revisit if support tickets about onboarding go up in the first two weeks, or when multi-workspace tests pass. Notice that the disagreement improved the decision: the launch got narrower. That happens more often than not when dissent is heard instead of overruled.",
+      },
+      {
+        type: "h2",
+        text: "Common ways it goes wrong",
+      },
+      {
+        type: "ul",
+        items: [
+          "Disagree and comply. People say \"I'll commit\" because they've learned arguing is pointless. You see it when the same people stop raising concerns at all.",
+          "Disagree and sabotage. The decision is accepted in the room and slow-walked outside it. Usually a sign the disagreement wasn't heard, or the owner wasn't clear.",
+          "The manager's shortcut. A leader uses the phrase to close discussion they didn't want to have. It works once.",
+          "Endless relitigating. With no revisit trigger written down, the decision comes back every time something goes slightly wrong.",
+          "Lost dissent. Nobody remembers who disagreed or why, so when the concern turns out to be right, the team learns nothing from it.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The last two have the same fix: a short written record of the decision, which includes the disagreement and when to look again. It doesn't need to be long. The post on how to write a decision record has a format that fits in five lines.",
+      },
+      {
+        type: "link",
+        text: "A short decision record format, with examples, that includes who disagreed and when to revisit.",
+        href: "/blog/how-to-write-a-decision-record",
+        linkLabel: "How to write a decision record",
+      },
+      {
+        type: "h2",
+        text: "Revisiting without relitigating",
+      },
+      {
+        type: "p",
+        text: "The revisit trigger is what makes it safe to commit. Marc can commit fully because he knows his concern has a date: if onboarding tickets rise, the team looks again, and his view gets a fair hearing with real data. Without that, committing feels like losing, and people who feel they've lost tend to keep fighting.",
+      },
+      {
+        type: "p",
+        text: "When the trigger fires, the owner reopens the decision deliberately, ideally with the people who disagreed in the room. When it hasn't fired, a new complaint about the decision gets a simple answer: \"We agreed to look again if X happens. Has it?\"",
+      },
+      {
+        type: "p",
+        text: "In practice, most of these records come out of meetings, and they get lost in the same place. For teams on Google Meet, Corteza captures decisions from each meeting with the quote they came from, and keeps the open questions and risks on the same subject in one thread, with who raised them, so a concern doesn't disappear when the meeting ends.",
+      },
+      {
+        type: "cta",
+        text: "Corteza captures the decisions from your Google Meet meetings, with the why and the open questions around them. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "recurring-meeting-audit",
     title: "How to Run a Recurring Meeting Audit: Keep, Change or Cancel",
     description:
