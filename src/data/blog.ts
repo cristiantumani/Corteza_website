@@ -25,6 +25,209 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "meeting-notes-template",
+    title: "Meeting Notes Template for Google Docs (Decisions First)",
+    description:
+      "A meeting notes template for Google Docs built around decisions, action items and open questions, with a filled-in example and how to set it up in a minute.",
+    date: "2026-12-21",
+    readTime: "7 min read",
+    category: "Processes & Tools",
+    author: "Cristian Tumani",
+    pitch: "Corteza reads your Google Meet transcripts and Gemini notes and fills these same sections for you: decisions, action items with owners and due dates when stated, open questions and risks, each linked to the meeting it came from.",
+    content: [
+      {
+        type: "p",
+        text: "Open the notes from any meeting three weeks ago and try to answer two questions: what did we decide, and who said they'd do what? In most teams you'll find a page of bullet points that follows the agenda, records who said what, and leaves the answers scattered somewhere in the middle. A meeting notes template fixes that by deciding in advance where the important things go. This post gives you one, built for Google Docs, that puts decisions, action items and open questions first.",
+      },
+      {
+        type: "p",
+        text: "It's deliberately short. A template only helps if someone fills it in during a real meeting, while also listening and talking, so every section has to earn its place.",
+      },
+      {
+        type: "h2",
+        text: "What most meeting notes templates get wrong",
+      },
+      {
+        type: "p",
+        text: "Search for a meeting notes template and you'll find dozens of variations of the same layout: title, date, attendees, agenda, a big \"Discussion\" box, and \"Next steps\" at the bottom. The problems come from that order:",
+      },
+      {
+        type: "ul",
+        items: [
+          "The discussion box gets all the attention. The note-taker writes down the conversation, and the outcomes become a hurried line at the end, if they make it at all.",
+          "Next steps have no owner or date. \"Look into the vendor contract\" isn't an action item; \"Diego reviews the vendor contract by Friday\" is.",
+          "There's no place for what's unresolved. Questions the meeting couldn't answer and risks someone raised vanish, because the template only asks for what was finished.",
+          "Each meeting starts from zero. Nothing carries over from last time, so last week's open items are forgotten unless someone remembers them.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "The meeting notes template",
+      },
+      {
+        type: "p",
+        text: "Copy this into a Google Doc. The sections are in the order people will want to read them later, not the order things happened in the meeting.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Meeting: name · date · attendees · note-taker",
+          "Still open from last time: each open item from the previous notes, with its status (done / still open / dropped)",
+          "Decisions: what was decided · why, in one line · who decided",
+          "Action items: owner · what · due date",
+          "Open questions: the question · who will answer it · by when",
+          "Risks: the risk · who raised it · what we'll do about it (or \"watching\")",
+          "Notes: anything else worth keeping, as short bullets (optional)",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Why this order",
+      },
+      {
+        type: "p",
+        text: "\"Still open from last time\" comes first because it's how the meeting should start: two minutes on what the last one left behind. It's the cheapest way to stop action items from quietly dying between meetings.",
+      },
+      {
+        type: "p",
+        text: "Decisions come next because they're what people search for later. Writing the why next to each one takes ten seconds and saves the next \"wait, why did we do this?\" conversation. Action items follow, each with an owner and a date, or it isn't finished being written. Open questions and risks get their own sections because they're the things most likely to cause trouble if nobody owns them. Notes go last and are optional: if a meeting produced good decisions and clear actions, nobody needs a transcript of the discussion.",
+      },
+      {
+        type: "callout",
+        label: "Key takeaway",
+        text: "A good meeting notes template puts outcomes before discussion: what's still open from last time, decisions with their why, action items with an owner and a date, and open questions and risks with someone responsible. If the notes from a meeting can't answer \"what did we decide and who's doing what?\" in ten seconds, the template is in the wrong order.",
+      },
+      {
+        type: "h2",
+        text: "How to set up the template in Google Docs",
+      },
+      {
+        type: "p",
+        text: "Google Docs has a built-in starting point. Type @ in a document and choose Meeting notes under building blocks, then pick a Calendar event: the doc is filled in with the event's title, date and attendees. According to Google's help center, this needs a work or school account, and attendees don't get access to the doc automatically, so share it with them.",
+      },
+      {
+        type: "link",
+        text: "Google's instructions for creating meeting notes from a Calendar event.",
+        href: "https://support.google.com/docs/answer/11324079",
+        linkLabel: "Add meeting notes to Google Calendar events",
+      },
+      {
+        type: "p",
+        text: "The built-in block gives you the header. Add the six sections above underneath it. To avoid rebuilding it every week, two simple options:",
+      },
+      {
+        type: "ol",
+        items: [
+          "One doc per recurring meeting. Keep a single running doc for the weekly sync, newest meeting at the top. \"Still open from last time\" is then just a scroll down.",
+          "One template doc to copy. Keep a doc called \"Meeting notes template\" in a shared drive and make a copy for each new meeting. Better for one-off meetings with different people.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For recurring meetings, the running doc is usually better. The history is in one place, and the note-taker can check last week's action items without searching.",
+      },
+      {
+        type: "h2",
+        text: "An example, filled in",
+      },
+      {
+        type: "p",
+        text: "Here is what a weekly product sync might look like with the template:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Meeting: Product sync · Tuesday · Lucía, Marc, Ana, Diego · notes: Ana",
+          "Still open from last time: Diego to review the vendor contract (done); Marc to estimate the export feature (still open, now due Thursday)",
+          "Decision: Ship the new onboarding flow next week for single-workspace accounts only. Why: the old flow is costing sign-ups, and multi-workspace cases aren't tested yet. Decided by Lucía.",
+          "Action item: Marc · finish multi-workspace tests · Friday",
+          "Action item: Ana · draft the release note · Monday",
+          "Open question: Do we tell existing customers before the change? · Lucía to answer · by Thursday",
+          "Risk: Support may get questions from accounts still on the old flow · raised by Diego · Diego prepares a short help article",
+          "Notes: Pricing page discussion moved to next week; Ana has the latest numbers.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Nine lines. Anyone who missed the meeting knows what happened in thirty seconds, and next week's \"still open\" section is already written: two action items, one question and one risk.",
+      },
+      {
+        type: "h2",
+        text: "How to take notes with it during the meeting",
+      },
+      {
+        type: "ul",
+        items: [
+          "Fill the outcome sections live. When someone says \"okay, let's do that\", write the decision right away and read it back: \"So we're shipping for single-workspace accounts only, right?\"",
+          "Ask for the owner and the date. If an action item has no owner, ask \"who takes this?\" before moving on. It's the note-taker's most useful sentence.",
+          "Park unresolved things as open questions. A question nobody can answer today goes in its section with a name next to it, instead of eating ten more minutes.",
+          "Leave three minutes at the end. Read the decisions and action items aloud. Corrections happen now, not in a reply-all tomorrow.",
+          "Rotate the note-taker. If the same person always takes notes, they never fully take part. A rotation also spreads the habit.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your team uses Gemini's \"Take notes for me\" in Google Meet, it can do the first draft of the notes for you. You still need someone to check that the decisions and owners are right, and that open questions didn't get summarized away.",
+      },
+      {
+        type: "link",
+        text: "What Gemini's meeting notes capture well, what they miss, and how to fill the gaps.",
+        href: "/blog/gemini-take-notes-for-me",
+        linkLabel: "Gemini \"Take notes for me\": what it captures and what it misses",
+      },
+      {
+        type: "h2",
+        text: "After the meeting: where the outcomes go",
+      },
+      {
+        type: "p",
+        text: "The notes are the first home for a meeting's outcomes, not the last. Within an hour, send a short recap to attendees and anyone affected, with the decisions and action items at the top. The post on writing a meeting recap email has templates for that.",
+      },
+      {
+        type: "link",
+        text: "How to write a recap people actually read, with four templates to copy.",
+        href: "/blog/meeting-recap-email",
+        linkLabel: "How to write a meeting recap email",
+      },
+      {
+        type: "p",
+        text: "Decisions that matter beyond this meeting (pricing, scope, hiring, architecture) also belong in a decision log, where people will look for them in six months. Meeting notes get buried under newer meetings; a decision log is organized by decision. If you don't have one yet, the decision log template is a simple place to start.",
+      },
+      {
+        type: "link",
+        text: "A free decision log template with the fields that matter.",
+        href: "/decision-log-template",
+        linkLabel: "Decision log template",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes with meeting notes",
+      },
+      {
+        type: "ul",
+        items: [
+          "Writing a transcript. If the notes are longer than the meeting's outcomes need, people stop reading them.",
+          "Action items without dates. \"Soon\" means never; \"Friday\" means Friday.",
+          "Skipping \"still open from last time\". It's the section that makes the template work across meetings.",
+          "Notes nobody can find. Attach the doc to the Calendar event or keep one running doc per meeting, so it's one click away.",
+          "Keeping sensitive topics in shared notes. Performance or personal matters don't belong in a doc the whole team can open.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "When the template does itself",
+      },
+      {
+        type: "p",
+        text: "The template works, but it depends on someone filling it in during every meeting. For teams on Google Meet, Corteza captures the same outcomes automatically from Meet transcripts and Gemini notes: decisions, action items with owners and due dates when they're stated, open questions and risks. Your own due and overdue items then arrive in a morning summary email, so \"still open from last time\" doesn't depend on anyone's memory.",
+      },
+      {
+        type: "cta",
+        text: "Corteza captures the decisions, action items, open questions and risks from your Google Meet meetings, without a bot in the call. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "disagree-and-commit",
     title: "Disagree and Commit: How to Use It Without Silencing People",
     description:

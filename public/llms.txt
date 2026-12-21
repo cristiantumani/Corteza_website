@@ -12,6 +12,7 @@ After a meeting, Corteza follows every decision and commitment until it's done. 
 
 ## Blog
 
+- [Meeting Notes Template for Google Docs (Decisions First)](/blog/meeting-notes-template): A copyable meeting notes template that puts what's still open, decisions, action items, open questions and risks first, with a filled-in example and Google Docs setup.
 - [Disagree and Commit: How to Use It Without Silencing People](/blog/disagree-and-commit): What disagree and commit means, when it works in a small team, a step-by-step way to use it, and how to revisit a decision without relitigating it.
 - [How to Run a Recurring Meeting Audit: Keep, Change or Cancel](/blog/recurring-meeting-audit): Four steps and five questions to decide which recurring meetings to keep, change, merge, move to writing or cancel, and how to cancel one without losing what it did.
 - [How to Write a Meeting Recap Email (With Templates)](/blog/meeting-recap-email): The structure of a recap people read, four templates to copy, and the mistakes that bury action items.
