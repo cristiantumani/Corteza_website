@@ -25,6 +25,194 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "written-status-updates",
+    title: "Written Status Updates: How to Replace Your Status Meeting",
+    description:
+      "How to replace a status meeting with written status updates people actually read: a five-line template, a rollout plan, and what to keep live.",
+    date: "2026-12-24",
+    readTime: "7 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: "Corteza captures the decisions and action items from the meeting you keep, and Slack's /decision records the ones made in an update's thread. Each owner then gets their due items in a morning email.",
+    content: [
+      {
+        type: "p",
+        text: "Every Wednesday at ten, eight people take turns saying what they did last week. Each update takes three minutes, and each is relevant to maybe two people in the room. The other six check email. Written status updates replace that ritual: each person writes five lines at a fixed time, everyone reads what matters to them in two minutes, and the hour goes back to work, or to the discussions that actually need people together.",
+      },
+      {
+        type: "p",
+        text: "Most teams that try it give up within a month. The updates get long, nobody reads them, blockers sit unnoticed, and someone suggests bringing the meeting back \"just to stay aligned\". This post covers how to avoid that: what to move to writing and what to keep live, a short template, how to roll it out, and how to make people read the updates.",
+      },
+      {
+        type: "h2",
+        text: "Which status meetings can become written status updates",
+      },
+      {
+        type: "p",
+        text: "The test is simple: what does the meeting produce? If most of it is one-way information (I did this, I'm doing that), it can move to writing. If it regularly produces decisions, or untangles problems that need three people talking at once, keep that part live.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Good candidates: weekly team status, project check-ins where each person reports in turn, cross-team syncs that are mostly \"here's what we shipped\", daily stand-ups in teams that rarely block each other.",
+          "Keep live: planning meetings, anything where the team makes trade-offs, 1:1s, retrospectives, and conversations about people or conflict.",
+          "Split: most status meetings are 80% reporting and 20% discussion. Move the reporting to writing and keep a short slot for the discussion.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you're not sure which of your meetings are which, the recurring meeting audit is a good place to start. \"Move to writing\" is one of its five verdicts.",
+      },
+      {
+        type: "link",
+        text: "Four steps and five questions to decide which recurring meetings to keep, change or cancel.",
+        href: "/blog/recurring-meeting-audit",
+        linkLabel: "How to run a recurring meeting audit",
+      },
+      {
+        type: "h2",
+        text: "A written status update template",
+      },
+      {
+        type: "p",
+        text: "Five lines. If an update needs more than that, it probably contains a discussion that should happen somewhere else.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Status: on track, at risk or blocked, with one line of why.",
+          "Done since last update: what finished, not what you worked on. Two or three items.",
+          "Next: the two or three things you'll finish before the next update.",
+          "Need from you: a name, what you need, and by when. Or \"nothing\".",
+          "Decisions: anything you decided that others should know, and anything waiting for someone else's decision.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Why these five lines",
+      },
+      {
+        type: "p",
+        text: "The status line lets a reader skip everything that's on track. \"Done\" instead of \"worked on\" keeps updates honest: a week of \"worked on the migration\" four times in a row tells you something a meeting would have hidden. \"Need from you\" with a name is the line that makes written updates better than the meeting, because a blocker addressed to Diego by Thursday is harder to miss than one mentioned in passing on a call.",
+      },
+      {
+        type: "p",
+        text: "The decisions line is the one most templates leave out, and it's the one that matters most later. People make small decisions all week. Status updates are where the rest of the team finds out about them, and where the ones that need someone else's call become visible.",
+      },
+      {
+        type: "callout",
+        label: "Key takeaway",
+        text: "A written status update works when it's short, posted at a fixed time and place, and built around what others need to act on: status with a reason, what finished, what's next, who needs to do what by when, and which decisions were made or are waiting. Move the reporting to writing; keep the decisions live.",
+      },
+      {
+        type: "h2",
+        text: "An example",
+      },
+      {
+        type: "p",
+        text: "Here's Ana's update on a Tuesday afternoon, for a team that replaced its Wednesday status meeting:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Status: at risk. The billing export depends on the new API, which slipped a week.",
+          "Done: CSV export for invoices; fixed the timezone bug in reports.",
+          "Next: PDF export; start on the API integration once it lands.",
+          "Need from you: Marc, a firm date for the API by Thursday, so I can tell Customer Success whether the export ships this month.",
+          "Decisions: dropped Excel format from the first version (CSV covers the requests we have). Waiting on Lucía: do we delay the release note or ship without the export?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Sixty words. Marc knows what he owes and by when. Lucía knows a decision is waiting for her. Everyone else knows the export is at risk and can stop reading.",
+      },
+      {
+        type: "h2",
+        text: "How to replace the status meeting",
+      },
+      {
+        type: "ol",
+        items: [
+          "Pick one meeting. Start with the most formulaic one, usually the weekly status or the stand-up.",
+          "Fix the time and place. For example, updates by Tuesday at 4 p.m., in one channel or one running doc. A fixed time is what makes it a habit instead of a favor.",
+          "Run both in parallel for two to four weeks. Updates go out on Tuesday, the meeting still happens on Wednesday, but it starts from the updates instead of repeating them.",
+          "Shrink the meeting to what's left. Usually that's the \"need from you\" and \"waiting on a decision\" items. Thirty minutes, or none in a quiet week.",
+          "Drop or keep the slot on purpose. If the short slot keeps producing decisions, keep it. If it doesn't, cancel it and say where blockers go now.",
+          "Check after a month. Are blockers being handled faster or slower? Is anyone surprised by things they should have known? Adjust the template, not the whole idea.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to get people to actually read them",
+      },
+      {
+        type: "p",
+        text: "Unread updates are how written status dies. A few habits prevent it:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Keep them short. If updates grow to a page, people skim the first one and skip the rest. Enforce the five lines kindly but firmly.",
+          "Put names in the asks. \"Need from you: Marc\" gets read by Marc. \"Need input from the team\" gets read by nobody.",
+          "The lead replies. When the manager or lead responds to asks within a day, people learn that updates lead to action, and they keep writing them properly.",
+          "Same place every time. One channel or one doc. Updates spread across DMs, threads and email might as well not exist.",
+          "Read them before the remaining meeting. If there's still a short live slot, start it with \"anything in the updates that needs discussion?\", not with another round of reports.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "What gets lost, and how to keep it",
+      },
+      {
+        type: "p",
+        text: "Teams that move to written updates sometimes notice that something is missing, and they're right. Two things in particular:",
+      },
+      {
+        type: "ul",
+        items: [
+          "The side conversations. Status meetings produce small moments where someone says \"wait, that affects us\". Keep replies to updates in threads, and encourage people to reply with exactly that.",
+          "Decisions made in threads. A reply chain under an update settles something, and three weeks later nobody can find it. These decisions need the same treatment as meeting decisions: written down once, in one place, with the why.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The second one is the bigger risk, because written work moves decisions out of meetings and into scattered threads. The post on async decision making covers how to make and record decisions without a meeting so they don't vanish into chat history.",
+      },
+      {
+        type: "link",
+        text: "How to make and record decisions asynchronously without losing the context.",
+        href: "/blog/async-decision-making-remote-teams",
+        linkLabel: "Async decision making for remote teams",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "ul",
+        items: [
+          "Writing a diary. \"Monday I did X, Tuesday I did Y\" is a timesheet, not an update. Report outcomes.",
+          "Hiding problems in the middle. \"At risk\" goes in the first line, not in paragraph three.",
+          "No owner for the process. Someone has to notice when updates stop arriving and nudge, at least for the first month.",
+          "Replacing the decisions along with the reports. If the old meeting was where trade-offs got made, keep a slot for that, or the decisions will drift into hallway conversations.",
+          "Judging it too early. The first two weeks feel like extra work. Give it four cycles before deciding.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Keeping the decisions from both places",
+      },
+      {
+        type: "p",
+        text: "After the switch, decisions come from two places: the meetings you kept and the threads under written updates. For teams on Google Meet and Slack, Corteza captures the decisions and action items from each Meet meeting, and the Slack /decision command records the ones settled in a thread, so both are recorded in Corteza, each with where it came from.",
+      },
+      {
+        type: "cta",
+        text: "Corteza captures the decisions and action items from your Google Meet meetings, and records the ones from Slack with /decision. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "meeting-notes-template",
     title: "Meeting Notes Template for Google Docs (Decisions First)",
     description:
