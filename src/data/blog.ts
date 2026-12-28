@@ -25,6 +25,193 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "retrospective-action-items",
+    title: "Retrospective Action Items That Actually Get Done",
+    description:
+      "Why retrospective action items rarely get done, and a simple way to write, track and review them so the next retro doesn't repeat the same complaints.",
+    date: "2026-12-28",
+    readTime: "7 min read",
+    category: "Engineering Leadership",
+    author: "Cristian Tumani",
+    pitch: "When your retro runs on Google Meet, Corteza captures its action items, with owners and due dates when stated, keeps them on the Action items page until done, and emails you your due ones each morning.",
+    content: [
+      {
+        type: "p",
+        text: "Third retro in a row, the same sticky note shows up: \"Code reviews take too long.\" Everyone agrees, someone says \"let's try to review faster\", and the board gets archived. Two weeks later, the note is back. Retrospective action items have a particular way of disappearing: the retro itself goes fine, people are honest, the discussion is good, and then nothing changes, because nobody is quite sure who was supposed to do what.",
+      },
+      {
+        type: "p",
+        text: "This post covers why that happens and a small system to fix it: how to write retrospective action items that can actually be done, where to keep them, and how to start each retro so the last one's items don't quietly die.",
+      },
+      {
+        type: "h2",
+        text: "Why retrospective action items don't get done",
+      },
+      {
+        type: "p",
+        text: "The reasons are almost always the same, whether the team does sprint retros, project post-mortems or quarterly reviews:",
+      },
+      {
+        type: "ul",
+        items: [
+          "They're intentions, not tasks. \"Communicate better with design\" can't be finished. Nobody can say on Friday whether it's done.",
+          "They belong to \"the team\". An item owned by everyone is owned by no one. It stays on the board until the board is archived.",
+          "There are too many. A good retro surfaces eight problems. Committing to fix all eight means fixing none.",
+          "They live on the retro board. The board is opened once every two weeks, for the retro. The work happens somewhere else: the sprint board, the backlog, someone's calendar.",
+          "Nobody checks. The next retro starts with a fresh board and a new round of sticky notes, so last time's items are never looked at again.",
+          "They compete with real work and lose. A retro item that isn't in the plan never gets time, because there's always something more urgent.",
+        ],
+      },
+      {
+        type: "p",
+        text: "None of this is specific to retros. It's the same reason action items from any meeting get forgotten. Retros are just the most visible case, because the same problems keep coming back with a date on them.",
+      },
+      {
+        type: "link",
+        text: "The general version: why action items from meetings get forgotten, and a simple system to close them.",
+        href: "/blog/meeting-action-items-not-getting-done",
+        linkLabel: "Meeting action items not getting done",
+      },
+      {
+        type: "h2",
+        text: "How to write retrospective action items that can be done",
+      },
+      {
+        type: "p",
+        text: "Every item that leaves the retro needs four things. If it's missing one, it isn't ready to leave the room.",
+      },
+      {
+        type: "ol",
+        items: [
+          "One owner, by name. Not \"the team\", not \"backend\". The owner doesn't have to do all the work, but they make sure it happens and report back.",
+          "A concrete action. Something you can see done or not done: \"Add a review rotation to the team calendar\", not \"review faster\".",
+          "A due date. Usually before the next retro. If it needs longer, set an intermediate step that fits.",
+          "How you'll know it worked. One line: \"PRs wait less than a day for a first review\" or \"no more Friday deploys without a second person\". This turns the item into an experiment you can check.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Here's the code review example, rewritten: \"Marc sets up a daily review rotation (one reviewer per day, posted in the team channel) by Monday. We'll know it worked if no PR waits more than a day for its first review over the next two weeks.\" It takes thirty seconds longer to write than \"review faster\", and it can actually be finished.",
+      },
+      {
+        type: "h3",
+        text: "Pick one to three items",
+      },
+      {
+        type: "p",
+        text: "Vote on the problems, then commit to at most three actions, ideally one or two. The rest stay on the board as known issues, not as commitments. A team that finishes two items every retro improves faster than one that writes eight and finishes none, and it learns that retro items are real.",
+      },
+      {
+        type: "callout",
+        label: "Key takeaway",
+        text: "A retrospective action item needs one named owner, a concrete action, a due date and a way to tell whether it worked. Commit to one to three per retro, put them where the team's real work is tracked, and start every retro by reviewing the last one's items before writing new ones.",
+      },
+      {
+        type: "h2",
+        text: "Where to keep them",
+      },
+      {
+        type: "p",
+        text: "Move each item out of the retro board and into wherever the team plans its work: the sprint board, the project tracker, the backlog. If retro items don't show up next to the features, they'll lose every prioritization fight they're not part of.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Label them. A \"retro\" tag makes them easy to find before the next retro.",
+          "Size them like any other work. If an item takes two days, those two days come out of the sprint, on purpose.",
+          "Mention them between retros. A ten-second check in the weekly meeting or the written update (\"review rotation: running, two PRs over a day this week\") keeps them alive.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Start every retro with the last retro's items",
+      },
+      {
+        type: "p",
+        text: "This is the single habit that changes the most. Before anyone writes a new sticky note, spend five minutes on the items from last time. For each one, the owner answers two questions: did it happen, and did it work?",
+      },
+      {
+        type: "ul",
+        items: [
+          "Done and it worked: close it, and say so. Teams rarely notice their own improvements unless someone points them out.",
+          "Done but it didn't work: that's useful. Discuss briefly why, and decide whether to try something else.",
+          "Not done: ask what got in the way, honestly. Then either recommit with a new date, or drop it on purpose.",
+          "Not done, twice: drop it, or escalate it. An item that slips two retros in a row isn't going to be done by willpower.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dropping items is fine. What hurts is the item that stays \"in progress\" forever, because it teaches everyone that retro commitments don't mean much.",
+      },
+      {
+        type: "h2",
+        text: "When the problem is bigger than the team",
+      },
+      {
+        type: "p",
+        text: "Some retro problems can't be fixed by the team alone: a slow approval process in another department, a tool nobody has budget for, a recurring meeting that eats every Tuesday. These need a different kind of action item, owned by whoever can raise it with the right person, often the team lead.",
+      },
+      {
+        type: "p",
+        text: "Write it as an action like any other (\"Lucía raises the deploy approval delay with the platform lead by Friday, with three examples\"), and treat the outcome as a decision someone else makes. The post on decision ownership has more on finding out who actually owns a call like that.",
+      },
+      {
+        type: "link",
+        text: "Who owns a decision, and how small teams can make that clear.",
+        href: "/blog/decision-ownership",
+        linkLabel: "Decision ownership: accountability for decisions in small teams",
+      },
+      {
+        type: "h2",
+        text: "A retro format with follow-through built in",
+      },
+      {
+        type: "p",
+        text: "Put together, a one-hour retro might look like this:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Last retro's items (5–10 minutes): each owner reports done / worked / dropped.",
+          "What happened (15 minutes): the usual round of what went well and what didn't, in any format the team likes.",
+          "Vote (5 minutes): pick the one to three problems that matter most.",
+          "Actions (15–20 minutes): for each chosen problem, agree on one action with an owner, a date and a success check.",
+          "Read back (5 minutes): someone reads the items aloud, and they go into the tracker before the meeting ends, not \"later\".",
+        ],
+      },
+      {
+        type: "p",
+        text: "The read-back is easy to skip and important. Items written into the tracker during the meeting exist. Items someone promises to \"write up after\" are already half gone.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "ul",
+        items: [
+          "Turning every complaint into an action. Some problems just need to be heard. Not every sticky note deserves a task.",
+          "Making the team lead own everything. If all items land on one person, they're delegated to nobody. Spread ownership.",
+          "Writing actions about other people's behavior. \"Product should give clearer specs\" isn't an action the team can take. \"Ana asks product for acceptance criteria before sprint planning\" is.",
+          "Skipping retros when things are busy. That's exactly when the follow-through slips.",
+          "Blame. A retro where items become accusations stops producing honest notes quickly.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Keeping retro items visible between retros",
+      },
+      {
+        type: "p",
+        text: "The hard part isn't the retro; it's the two weeks after it. For teams that hold their retros on Google Meet, Corteza captures the action items from the meeting, with owners and due dates when they're stated, and your due and overdue items arrive in your morning email. When one is marked done, Corteza asks whether it also resolves a related open question, so the problem behind it gets closed too.",
+      },
+      {
+        type: "cta",
+        text: "Corteza captures the action items from your Google Meet retros and keeps them in front of you until they're done. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "written-status-updates",
     title: "Written Status Updates: How to Replace Your Status Meeting",
     description:
