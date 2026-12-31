@@ -25,6 +25,205 @@ export interface BlogSection {
 
 export const posts: BlogPost[] = [
   {
+    slug: "one-on-one-meeting-template",
+    title: "One-on-One Meeting Template: Weekly, Monthly and First 1:1",
+    description:
+      "Copyable one-on-one meeting templates for managers and direct reports: a weekly 1:1, a monthly growth conversation, a quarterly look-back and the first 1:1.",
+    date: "2026-12-31",
+    readTime: "7 min read",
+    category: "Team Productivity",
+    author: "Cristian Tumani",
+    pitch: "With the optional calendar permission, Corteza's morning email preps today's Google Meet meetings with what's still open from earlier sessions, and people matters stay visible only to the person whose meeting it was.",
+    content: [
+      {
+        type: "p",
+        text: "Most managers start with a one-on-one meeting template that looks thorough: goals, priorities, blockers, feedback, wellbeing, career, all on one page. By the third week half the headings are empty, and the 1:1 has quietly turned into a status update. A good one-on-one meeting template is shorter than you'd expect, and you need more than one: a light one for the weekly conversation, and separate ones for the deeper conversations that only make sense once a month or once a quarter.",
+      },
+      {
+        type: "p",
+        text: "This post gives you four, ready to copy into a shared doc: the weekly 1:1, a monthly growth conversation, a quarterly look-back, and the very first 1:1 with a new direct report or a new manager. For how to prepare in the five minutes before a 1:1, see the companion post on preparing for a 1:1 meeting.",
+      },
+      {
+        type: "link",
+        text: "A five-minute routine to prepare for a 1:1, based on what's still open between you.",
+        href: "/blog/how-to-prepare-for-a-1-1-meeting",
+        linkLabel: "How to prepare for a 1:1 meeting in 5 minutes",
+      },
+      {
+        type: "h2",
+        text: "What a one-on-one meeting template should do",
+      },
+      {
+        type: "p",
+        text: "A template earns its place if it does three things:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Make the direct report's agenda come first. The 1:1 is their meeting. A template that starts with the manager's topics ends with the manager's topics.",
+          "Carry things over. Last time's commitments should be the first thing either of you sees, so promises don't evaporate between meetings.",
+          "Stay small enough to fill in. If a section is empty three weeks running, it doesn't belong in the weekly template. Move it to the monthly or quarterly one.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Use one running doc per 1:1, shared between the two of you, with the newest meeting at the top. The history is then always one scroll away, which matters more than any heading.",
+      },
+      {
+        type: "h2",
+        text: "Template 1: the weekly 1:1",
+      },
+      {
+        type: "p",
+        text: "Thirty minutes, every week or every two weeks. Five short sections:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Open from last time: each next step from the previous 1:1, marked done, still open (new date) or dropped.",
+          "Your topics (direct report): what's on your mind, what's in the way, what you need a decision on. Added during the week, not in the first minute.",
+          "My topics (manager): context they should have, decisions that affect them, anything you need from them.",
+          "Feedback, either way (optional): one thing that went well, one thing to change. Skip it when there's nothing; don't invent it.",
+          "Next steps: owner · what · by when. Usually two or three.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The direct report's section comes before the manager's on purpose. If time runs out, it should run out on the manager's topics, which can usually go in a message instead.",
+      },
+      {
+        type: "h3",
+        text: "A filled-in example",
+      },
+      {
+        type: "ul",
+        items: [
+          "Open from last time: Diego shares the on-call proposal (done); Marta confirms the release date with product (still open, now by Friday).",
+          "Diego's topics: the on-call proposal, does it go to the team this week? Feeling stretched between the billing work and support escalations.",
+          "Marta's topics: the platform team wants a reviewer from our side for the API change; would Diego like to do it?",
+          "Feedback: the incident write-up last week was clear and fast; it was shared with the other teams as an example.",
+          "Next steps: Marta moves support escalations to the rotation for two weeks (Monday) · Diego presents the on-call proposal at Thursday's meeting · Marta confirms the release date (Friday).",
+        ],
+      },
+      {
+        type: "callout",
+        label: "Key takeaway",
+        text: "Keep the weekly one-on-one template to five lines: what's open from last time, the direct report's topics first, the manager's topics, optional feedback, and next steps with an owner and a date. Move career, goals and wellbeing to a monthly or quarterly 1:1 where they get real time instead of an empty heading every week.",
+      },
+      {
+        type: "h2",
+        text: "Template 2: the monthly growth 1:1",
+      },
+      {
+        type: "p",
+        text: "Once a month, replace the weekly agenda with a conversation about the person rather than the work. Tell them a few days ahead, so they can think about it. Four questions are enough:",
+      },
+      {
+        type: "ol",
+        items: [
+          "What gave you energy this month, and what drained it?",
+          "What's one skill you want to get better at in the next few months?",
+          "What would help with that: a project, a person to learn from, time, training?",
+          "Is there anything about how we work together that I should change?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Write down the answers to questions two and three, with a next step. Without that, growth conversations feel nice and change nothing, and the person notices.",
+      },
+      {
+        type: "h2",
+        text: "Template 3: the quarterly look-back",
+      },
+      {
+        type: "p",
+        text: "Once a quarter, zoom out. This one is worth 45 to 60 minutes and some preparation from both sides:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Looking back: what are you most proud of from the last three months? What would you do differently?",
+          "Goals: where did last quarter's goals land? Which ones still matter?",
+          "Next quarter: two or three goals, each with what \"done\" looks like.",
+          "Career: is the role still going where you want it to? What's the next step, and what's in the way?",
+          "Us: what should each of us keep doing, start doing, stop doing?",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your company has formal reviews, the quarterly look-back makes them easy. Nothing in a review should be a surprise to someone who's had four of these conversations.",
+      },
+      {
+        type: "h2",
+        text: "Template 4: the first 1:1",
+      },
+      {
+        type: "p",
+        text: "The first 1:1 with a new direct report, or with a new manager, sets how all the others will go. Skip the status and use it to learn how the other person works:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Working style: how do you like to get feedback? In writing or in person, right away or saved for the 1:1?",
+          "Communication: when something is urgent, how should I reach you? What's not urgent enough to interrupt you for?",
+          "Expectations: what does a great first three months look like, from each side?",
+          "History: what worked well with previous managers or teams, and what didn't?",
+          "The 1:1 itself: how often, how long, and who writes what in the doc?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep the answers at the top of the shared doc. Reread them after a couple of months; they tend to be more accurate than either of you remembers.",
+      },
+      {
+        type: "h2",
+        text: "How to keep the template working",
+      },
+      {
+        type: "ul",
+        items: [
+          "The direct report writes first. Ask them to add their topics during the week, so the 1:1 starts with what's on their mind, not with what's on yours.",
+          "Write the next steps before you leave. Thirty seconds at the end, with an owner and a date for each. It's the same habit that makes action items from any meeting stick.",
+          "Don't cancel, move. A cancelled 1:1 tells the person they're the first thing to go when you're busy. If you must, move it within the same week.",
+          "Prune the template every quarter. Remove any section that has been empty for a month. Add one only if it's come up three times.",
+          "Keep sensitive things out of the shared doc unless you both agree. Performance concerns, health, pay and \"I'm thinking about leaving\" are conversations, not bullet points.",
+        ],
+      },
+      {
+        type: "link",
+        text: "Why action items from meetings get forgotten, and a simple system to close them.",
+        href: "/blog/meeting-action-items-not-getting-done",
+        linkLabel: "Meeting action items not getting done",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes with 1:1 templates",
+      },
+      {
+        type: "ul",
+        items: [
+          "One giant template for every week. It turns the conversation into a form. Split it by cadence.",
+          "Manager's agenda first. The person learns their topics are an afterthought and stops bringing them.",
+          "Status updates in the 1:1. If most of the time goes to \"what did you work on\", move that to a written update and keep the 1:1 for what's in the way.",
+          "No carry-over. Without \"open from last time\", every 1:1 starts from zero and promises quietly expire.",
+          "A template nobody reads. If neither of you opens the doc between meetings, it's too long or in the wrong place.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Knowing what's open before you walk in",
+      },
+      {
+        type: "p",
+        text: "The weekly template's first section is the one that's hardest to keep up, because what's open between two people is spread across many meetings, not just the 1:1. For teams on Google Meet, Corteza's morning summary preps each of today's meetings with what is still open from its earlier sessions (with the optional calendar permission), and people matters such as performance, pay or someone leaving stay visible only to the person whose meeting it was.",
+      },
+      {
+        type: "cta",
+        text: "Corteza keeps track of what's still open from your Google Meet meetings, so you start each conversation where the last one left off. Request early access to the private beta, free during the beta.",
+      },
+    ],
+  },
+  {
     slug: "retrospective-action-items",
     title: "Retrospective Action Items That Actually Get Done",
     description:
