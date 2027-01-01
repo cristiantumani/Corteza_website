@@ -18,16 +18,21 @@ review agent (in the corteza.app repo) keeps it up to date. When in doubt, leave
   words) with a one-line why; the quote shows when you open the outcome ("In the meeting").
 - **Review:** AI-captured outcomes can be confirmed or dismissed; dismissals teach the extraction.
 - **Action items:** owners, due dates, done/cancelled; an Active and a Resolved tab; the text, the why
-  and the owners can be edited; "Does this also resolve…?" when one is done.
+  and the owners can be edited; "Does this also resolve…?" when one is done. An owner can be someone
+  who doesn't use Corteza (a supplier, an agency), added by name; the Everyone view filters by person.
 - **Action items in Google Calendar (optional, off by default):** turn it on in Settings and your own
   open action items with a due date go to a "Corteza" list in Google Tasks, so they show on your
   Google Calendar. Completing a task or moving its date in Google updates Corteza ("via Google Tasks").
 - **Open questions and risks:** who raised them; a question is marked answered (with the answer), a risk
-  mitigated (with how), and either can be reopened.
+  closed as mitigated (with how) or acknowledged, when it already happened or can't be avoided (with what
+  you're doing about it, and an offer to add an action item), and either can be reopened.
 - **Topic threads:** a question, its risks, decisions and next steps about one subject stay together.
   Each open question or risk shows how long it has been open and its next step (or "No next step"),
   the whole thread has its own view, a decision in the thread can be used as the answer, and an item
   can be marked "Not related" to take it out.
+  Decisions revisited: when a new decision changes or repeats an earlier one, Corteza notices; a changed
+  decision is marked Replaced and Search answers with the one that holds. This is part of the linking
+  below, with the same rollout.
   Linking a new meeting's outcomes to earlier meetings (and suggesting to close the earlier items a new
   decision resolves) is being turned on workspace by workspace, so don't present it as available to
   everyone yet.
@@ -51,8 +56,10 @@ review agent (in the corteza.app repo) keeps it up to date. When in doubt, leave
 - **Other inputs:** Chrome extension, manual entry, transcript upload, Slack `/decision`.
 - **Your AI assistant:** connect Corteza to Claude, ChatGPT or another assistant that supports MCP
   connectors (Settings → AI assistants, sign in with Google). Ask it what was decided, what's pending
-  or to prepare your day; it sees only what you see, never sensitive topics. It can also propose
-  changes (record a decision, add or update an action item, close a question or risk): each is shown
+  or to prepare your day, what's new since yesterday, or what's waiting for review; it sees only what
+  you see, never sensitive topics. It can also propose
+  changes (record a decision, add or update an action item, close a question or risk, confirm or
+  dismiss a captured outcome): each is shown
   first, made only when you confirm, marked "via" the assistant and can be undone for 24 hours.
   Admins can limit assistants to reading or turn them off.
 - **Help chat in the app:** an AI help agent (Sidebar → Help) answers how-to questions from Corteza's
